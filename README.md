@@ -71,8 +71,8 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 <a href="https://github.com/nitya-prakash-pandey-2005/AgroSkin-AI"><img src="./profile/projects/04.svg" width="49%" alt="AgroSkin-AI: AI-powered skin disease detection system for rural healthcare using computer vision and deep learning."/></a>
 </p>
 <p>
-<a href="https://github.com/nitya-prakash-pandey-2005/shrutismriti"><img src="./profile/projects/05.svg" width="49%" alt="shrutismriti: Voice-first hearing and memory check for Indian elders who cannot read. WHO ICOPE + digits-in-noise + 10/66 word list, by voice in 22 Indian languages. Built on Wispr Flow. Awareness check, not a diagnosis."/></a>
-<a href="https://github.com/nitya-prakash-pandey-2005/apni-awaaz"><img src="./profile/projects/06.svg" width="49%" alt="apni-awaaz: Voice banking for Indians who lost their voice to throat cancer, stroke or ALS. Type or tap in any Indian language and speak in your own cloned voice, with live captions of the other person. Built on Gnani AI voice cloning, Timbre, Prisma and Evon."/></a>
+<a href="https://github.com/nitya-prakash-pandey-2005/tds-maze-site"><img src="./profile/projects/05.svg" width="49%" alt="tds-maze-site: Static site"/></a>
+<a href="https://github.com/nitya-prakash-pandey-2005/shrutismriti"><img src="./profile/projects/06.svg" width="49%" alt="shrutismriti: Voice-first hearing and memory check for Indian elders who cannot read. WHO ICOPE + digits-in-noise + 10/66 word list, by voice in 22 Indian languages. Built on Wispr Flow. Awareness check, not a diagnosis."/></a>
 </p>
 <!-- AUTO:PROJECTS:END -->
 
@@ -93,19 +93,19 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 ## ⚡ Recent activity
 
 <!-- AUTO:ACTIVITY:START -->
-<img src="./profile/feed.svg" width="100%" alt="Recent activity: commit shrutismriti 5 hours ago; commit shrutismriti 6 hours ago; commit apni-awaaz 2 weeks ago; commit pukaar 2 weeks ago; commit dadi-vs-scammers 2 weeks ago; commit apni-awaaz 2 weeks ago; commit pukaar 2 weeks ago; commit dadi-vs-scammers 2 weeks ago"/>
+<img src="./profile/feed.svg" width="100%" alt="Recent activity: commit tds-maze-site 2 hours ago; commit shrutismriti 4 hours ago; commit shrutismriti 15 hours ago; commit apni-awaaz 2 weeks ago; commit pukaar 2 weeks ago; commit dadi-vs-scammers 2 weeks ago; commit apni-awaaz 2 weeks ago; commit pukaar 2 weeks ago"/>
 
 <details>
 <summary><b>Event log with links</b></summary>
 
-- **3 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): docs(deck): redesign with diagrams, icons and designed boxes (19 slides) [`8b988cd`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/8b988cdb97f13fcf4e5e5ea2a0f3f0746ec6b79d) <sub>5 hours ago</sub>
-- **16 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): Merge GitHub&#x27;s initial commit (keep the project&#x27;s MIT licence and not… [`0e55848`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/0e55848ca2b051eadeb80781b144624e9aa0dc14) <sub>6 hours ago</sub>
+- **13 commits** to [tds-maze-site](https://github.com/nitya-prakash-pandey-2005/tds-maze-site): by-item 14 [`7a7b7bc`](https://github.com/nitya-prakash-pandey-2005/tds-maze-site/commit/7a7b7bc774d0622094b636b2fade6b3895da282d) <sub>2 hours ago</sub>
+- **4 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): fix(deck): print-safe highlight boxes and numbers; build refuses CSS … [`85d1321`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/85d1321034a339cdbd3bfa59de477a5dc50bdcac) <sub>4 hours ago</sub>
+- **16 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): Merge GitHub&#x27;s initial commit (keep the project&#x27;s MIT licence and not… [`0e55848`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/0e55848ca2b051eadeb80781b144624e9aa0dc14) <sub>15 hours ago</sub>
 - **1 commit** to [apni-awaaz](https://github.com/nitya-prakash-pandey-2005/apni-awaaz): chore(meta): describe Evon v3.3 as supported, not used; the demos run… [`66a3a2c`](https://github.com/nitya-prakash-pandey-2005/apni-awaaz/commit/66a3a2c4a6fd92eee2c45da85879e5fb0a65eee2) <sub>2 weeks ago</sub>
 - **1 commit** to [pukaar](https://github.com/nitya-prakash-pandey-2005/pukaar): chore(meta): describe Evon v3.3 as supported, not used; the demos run… [`1437846`](https://github.com/nitya-prakash-pandey-2005/pukaar/commit/1437846e47d3a22a584d7a5fe47bc507e7b2dc69) <sub>2 weeks ago</sub>
 - **1 commit** to [dadi-vs-scammers](https://github.com/nitya-prakash-pandey-2005/dadi-vs-scammers): chore(meta): describe Evon v3.3 as supported, not used; the demos run… [`7143d94`](https://github.com/nitya-prakash-pandey-2005/dadi-vs-scammers/commit/7143d9422033c79e710083b77f88aa85b9646b81) <sub>2 weeks ago</sub>
 - **80 commits** to [apni-awaaz](https://github.com/nitya-prakash-pandey-2005/apni-awaaz): docs: add the demo videos link (Google Drive) to README, pitch PDFs a… [`956ac5f`](https://github.com/nitya-prakash-pandey-2005/apni-awaaz/commit/956ac5f890c32d5ba23da536759fa1e889bb5e75) <sub>2 weeks ago</sub>
 - **84 commits** to [pukaar](https://github.com/nitya-prakash-pandey-2005/pukaar): docs: add the demo videos link (Google Drive) to README, pitch PDFs a… [`f3bdf16`](https://github.com/nitya-prakash-pandey-2005/pukaar/commit/f3bdf163438f9f0822512c5cdc1cac60060cce04) <sub>2 weeks ago</sub>
-- **98 commits** to [dadi-vs-scammers](https://github.com/nitya-prakash-pandey-2005/dadi-vs-scammers): docs: add the demo videos link (Google Drive) to README, pitch PDFs a… [`142e339`](https://github.com/nitya-prakash-pandey-2005/dadi-vs-scammers/commit/142e339476c31eeceb3bd282b4764f12693e44b7) <sub>2 weeks ago</sub>
 
 </details>
 <!-- AUTO:ACTIVITY:END -->
@@ -118,6 +118,6 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 
 <div align="center">
 <!-- AUTO:UPDATED:START -->
-<sub>Auto-refreshed by GitHub Actions on 29 Nov 2026, 06:48 IST</sub>
+<sub>Auto-refreshed by GitHub Actions on 29 Nov 2026, 15:55 IST</sub>
 <!-- AUTO:UPDATED:END -->
 </div>
