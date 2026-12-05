@@ -93,12 +93,12 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 ## ⚡ Recent activity
 
 <!-- AUTO:ACTIVITY:START -->
-<img src="./profile/feed.svg" width="100%" alt="Recent activity: commit forgebench 2 hours ago; commit shrutismriti 4 days ago; commit tds-maze-site 5 days ago; commit shrutismriti 5 days ago; commit shrutismriti 6 days ago; commit apni-awaaz 3 weeks ago; commit pukaar 3 weeks ago; commit dadi-vs-scammers 3 weeks ago"/>
+<img src="./profile/feed.svg" width="100%" alt="Recent activity: commit forgebench 8 hours ago; commit shrutismriti 4 days ago; commit tds-maze-site 5 days ago; commit shrutismriti 5 days ago; commit shrutismriti 6 days ago; commit apni-awaaz 3 weeks ago; commit pukaar 3 weeks ago; commit dadi-vs-scammers 3 weeks ago"/>
 
 <details>
 <summary><b>Event log with links</b></summary>
 
-- **1 commit** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): ForgeBench: proof-carrying coding task factory [`12b595e`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/12b595eda2bd736cbcc1594c45e8545f051b9e93) <sub>2 hours ago</sub>
+- **1 commit** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): ForgeBench: proof-carrying coding task factory [`12b595e`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/12b595eda2bd736cbcc1594c45e8545f051b9e93) <sub>8 hours ago</sub>
 - **7 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): docs: deck links the demo video [`e351b5b`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/e351b5bfef421b6503a704101f2731bd6a86e54c) <sub>4 days ago</sub>
 - **13 commits** to [tds-maze-site](https://github.com/nitya-prakash-pandey-2005/tds-maze-site): by-item 14 [`7a7b7bc`](https://github.com/nitya-prakash-pandey-2005/tds-maze-site/commit/7a7b7bc774d0622094b636b2fade6b3895da282d) <sub>5 days ago</sub>
 - **4 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): fix(deck): print-safe highlight boxes and numbers; build refuses CSS … [`85d1321`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/85d1321034a339cdbd3bfa59de477a5dc50bdcac) <sub>5 days ago</sub>
@@ -118,6 +118,6 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 
 <div align="center">
 <!-- AUTO:UPDATED:START -->
-<sub>Auto-refreshed by GitHub Actions on 05 Dec 2026, 00:35 IST</sub>
+<sub>Auto-refreshed by GitHub Actions on 05 Dec 2026, 07:18 IST</sub>
 <!-- AUTO:UPDATED:END -->
 </div>
