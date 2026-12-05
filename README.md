@@ -93,16 +93,16 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 ## ⚡ Recent activity
 
 <!-- AUTO:ACTIVITY:START -->
-<img src="./profile/feed.svg" width="100%" alt="Recent activity: commit forgebench 17 hours ago; commit shrutismriti 4 days ago; commit tds-maze-site 6 days ago; commit shrutismriti 6 days ago; commit shrutismriti 6 days ago; commit apni-awaaz 3 weeks ago; commit pukaar 3 weeks ago; commit dadi-vs-scammers 3 weeks ago"/>
+<img src="./profile/feed.svg" width="100%" alt="Recent activity: commit forgebench 1 day ago; commit shrutismriti 5 days ago; commit tds-maze-site 6 days ago; commit shrutismriti 6 days ago; commit shrutismriti 1 week ago; commit apni-awaaz 3 weeks ago; commit pukaar 3 weeks ago; commit dadi-vs-scammers 3 weeks ago"/>
 
 <details>
 <summary><b>Event log with links</b></summary>
 
-- **1 commit** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): ForgeBench: proof-carrying coding task factory [`12b595e`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/12b595eda2bd736cbcc1594c45e8545f051b9e93) <sub>17 hours ago</sub>
-- **7 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): docs: deck links the demo video [`e351b5b`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/e351b5bfef421b6503a704101f2731bd6a86e54c) <sub>4 days ago</sub>
+- **1 commit** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): ForgeBench: proof-carrying coding task factory [`12b595e`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/12b595eda2bd736cbcc1594c45e8545f051b9e93) <sub>1 day ago</sub>
+- **7 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): docs: deck links the demo video [`e351b5b`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/e351b5bfef421b6503a704101f2731bd6a86e54c) <sub>5 days ago</sub>
 - **13 commits** to [tds-maze-site](https://github.com/nitya-prakash-pandey-2005/tds-maze-site): by-item 14 [`7a7b7bc`](https://github.com/nitya-prakash-pandey-2005/tds-maze-site/commit/7a7b7bc774d0622094b636b2fade6b3895da282d) <sub>6 days ago</sub>
 - **4 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): fix(deck): print-safe highlight boxes and numbers; build refuses CSS … [`85d1321`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/85d1321034a339cdbd3bfa59de477a5dc50bdcac) <sub>6 days ago</sub>
-- **16 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): Merge GitHub&#x27;s initial commit (keep the project&#x27;s MIT licence and not… [`0e55848`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/0e55848ca2b051eadeb80781b144624e9aa0dc14) <sub>6 days ago</sub>
+- **16 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): Merge GitHub&#x27;s initial commit (keep the project&#x27;s MIT licence and not… [`0e55848`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/0e55848ca2b051eadeb80781b144624e9aa0dc14) <sub>1 week ago</sub>
 - **1 commit** to [apni-awaaz](https://github.com/nitya-prakash-pandey-2005/apni-awaaz): chore(meta): describe Evon v3.3 as supported, not used; the demos run… [`66a3a2c`](https://github.com/nitya-prakash-pandey-2005/apni-awaaz/commit/66a3a2c4a6fd92eee2c45da85879e5fb0a65eee2) <sub>3 weeks ago</sub>
 - **1 commit** to [pukaar](https://github.com/nitya-prakash-pandey-2005/pukaar): chore(meta): describe Evon v3.3 as supported, not used; the demos run… [`1437846`](https://github.com/nitya-prakash-pandey-2005/pukaar/commit/1437846e47d3a22a584d7a5fe47bc507e7b2dc69) <sub>3 weeks ago</sub>
 - **1 commit** to [dadi-vs-scammers](https://github.com/nitya-prakash-pandey-2005/dadi-vs-scammers): chore(meta): describe Evon v3.3 as supported, not used; the demos run… [`7143d94`](https://github.com/nitya-prakash-pandey-2005/dadi-vs-scammers/commit/7143d9422033c79e710083b77f88aa85b9646b81) <sub>3 weeks ago</sub>
@@ -118,6 +118,6 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 
 <div align="center">
 <!-- AUTO:UPDATED:START -->
-<sub>Auto-refreshed by GitHub Actions on 05 Dec 2026, 16:13 IST</sub>
+<sub>Auto-refreshed by GitHub Actions on 06 Dec 2026, 00:45 IST</sub>
 <!-- AUTO:UPDATED:END -->
 </div>
