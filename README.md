@@ -93,14 +93,14 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 ## ⚡ Recent activity
 
 <!-- AUTO:ACTIVITY:START -->
-<img src="./profile/feed.svg" width="100%" alt="Recent activity: commit forgebench 1 minute ago; commit forgebench 2 days ago; commit shrutismriti 5 days ago; commit tds-maze-site 1 week ago; commit shrutismriti 1 week ago; commit shrutismriti 1 week ago; commit apni-awaaz 3 weeks ago; commit pukaar 3 weeks ago"/>
+<img src="./profile/feed.svg" width="100%" alt="Recent activity: commit forgebench 6 hours ago; commit forgebench 2 days ago; commit shrutismriti 6 days ago; commit tds-maze-site 1 week ago; commit shrutismriti 1 week ago; commit shrutismriti 1 week ago; commit apni-awaaz 3 weeks ago; commit pukaar 3 weeks ago"/>
 
 <details>
 <summary><b>Event log with links</b></summary>
 
-- **11 commits** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): Harbor 0.25 task packages: five click feature tasks at 8.5.1, with bu… [`f08304c`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/f08304c43fe545b3d36d7a9a89df5208e30bf8a1) <sub>1 minute ago</sub>
+- **12 commits** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): Idea deck: Harbor click tasks and codebase run [`9a1f8e8`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/9a1f8e8dd8f0db72cfa791fc56cf08176c1b5924) <sub>6 hours ago</sub>
 - **1 commit** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): ForgeBench: proof-carrying coding task factory [`12b595e`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/12b595eda2bd736cbcc1594c45e8545f051b9e93) <sub>2 days ago</sub>
-- **7 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): docs: deck links the demo video [`e351b5b`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/e351b5bfef421b6503a704101f2731bd6a86e54c) <sub>5 days ago</sub>
+- **7 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): docs: deck links the demo video [`e351b5b`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/e351b5bfef421b6503a704101f2731bd6a86e54c) <sub>6 days ago</sub>
 - **13 commits** to [tds-maze-site](https://github.com/nitya-prakash-pandey-2005/tds-maze-site): by-item 14 [`7a7b7bc`](https://github.com/nitya-prakash-pandey-2005/tds-maze-site/commit/7a7b7bc774d0622094b636b2fade6b3895da282d) <sub>1 week ago</sub>
 - **4 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): fix(deck): print-safe highlight boxes and numbers; build refuses CSS … [`85d1321`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/85d1321034a339cdbd3bfa59de477a5dc50bdcac) <sub>1 week ago</sub>
 - **16 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): Merge GitHub&#x27;s initial commit (keep the project&#x27;s MIT licence and not… [`0e55848`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/0e55848ca2b051eadeb80781b144624e9aa0dc14) <sub>1 week ago</sub>
@@ -118,6 +118,6 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 
 <div align="center">
 <!-- AUTO:UPDATED:START -->
-<sub>Auto-refreshed by GitHub Actions on 06 Dec 2026, 23:24 IST</sub>
+<sub>Auto-refreshed by GitHub Actions on 07 Dec 2026, 05:45 IST</sub>
 <!-- AUTO:UPDATED:END -->
 </div>
