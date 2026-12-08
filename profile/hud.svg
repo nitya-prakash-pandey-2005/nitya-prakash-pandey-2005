@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="378" viewBox="0 0 900 378" role="img" aria-label="GitHub telemetry: contributions 1439, commits 1416, active days 48, repositories 21, streak 1, best streak 4">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="378" viewBox="0 0 900 378" role="img" aria-label="GitHub telemetry: contributions 1445, commits 1422, active days 49, repositories 21, streak 1, best streak 4">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#060B18"/><stop offset="1" stop-color="#0C1630"/></linearGradient>
   <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#FFFFFF" stroke-opacity=".03"/></pattern>
@@ -56,15 +56,15 @@
   </g>
   <circle cx="83.0" cy="148" r="36" fill="none" stroke="#38BDF8" stroke-width="1.2" class="sonar" style="animation-delay:0.00s"/>
   <circle cx="83.0" cy="148" r="44" fill="#38BDF8" fill-opacity=".05" stroke="#38BDF8" stroke-width="5" stroke-linecap="round"
-          stroke-dasharray="276.5" style="stroke-dashoffset:117.3; animation-delay:0.25s"
+          stroke-dasharray="276.5" style="stroke-dashoffset:116.7; animation-delay:0.25s"
           transform="rotate(-90 83.0 148)" class="arc" filter="url(#glow)" opacity="1"/>
   <g opacity="1">
-    <circle cx="62.9" cy="187.1" r="3.2" fill="#FFFFFF" class="tip" style="animation-delay:1.55s"/>
-    <circle cx="62.9" cy="187.1" r="4" fill="none" stroke="#38BDF8" stroke-width="1.5" class="ping" style="animation-delay:1.85s"/>
+    <circle cx="62.3" cy="186.8" r="3.2" fill="#FFFFFF" class="tip" style="animation-delay:1.55s"/>
+    <circle cx="62.3" cy="186.8" r="4" fill="none" stroke="#38BDF8" stroke-width="1.5" class="ping" style="animation-delay:1.85s"/>
   </g>
   <circle cx="83.0" cy="148" r="21" fill="#060B18" fill-opacity=".75"/>
-  <g clip-path="url(#cnt0)"><g class="count" style="--h:180px;animation-delay:0.25s"><text x="83.0" y="156" class="val" text-anchor="middle">1,439</text><text x="83.0" y="126" class="val" text-anchor="middle">1,199</text><text x="83.0" y="96" class="val" text-anchor="middle">959</text><text x="83.0" y="66" class="val" text-anchor="middle">720</text><text x="83.0" y="36" class="val" text-anchor="middle">480</text><text x="83.0" y="6" class="val" text-anchor="middle">240</text><text x="83.0" y="-24" class="val" text-anchor="middle">0</text></g></g>
-  <path d="M83.0,104.0 A44,44 0 1 1 62.9,187.1" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" pathLength="100" class="charge" style="animation-delay:2.25s" filter="url(#glow)"/>
+  <g clip-path="url(#cnt0)"><g class="count" style="--h:180px;animation-delay:0.25s"><text x="83.0" y="156" class="val" text-anchor="middle">1,445</text><text x="83.0" y="126" class="val" text-anchor="middle">1,204</text><text x="83.0" y="96" class="val" text-anchor="middle">963</text><text x="83.0" y="66" class="val" text-anchor="middle">722</text><text x="83.0" y="36" class="val" text-anchor="middle">482</text><text x="83.0" y="6" class="val" text-anchor="middle">241</text><text x="83.0" y="-24" class="val" text-anchor="middle">0</text></g></g>
+  <path d="M83.0,104.0 A44,44 0 1 1 62.3,186.8" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" pathLength="100" class="charge" style="animation-delay:2.25s" filter="url(#glow)"/>
   <text x="83.0" y="234" class="lbl glitch" text-anchor="middle" style="fill:#E8EEF9;animation-delay:3.0s">CONTRIBUTIONS</text>
   <text x="83.0" y="251" class="small" text-anchor="middle">last 12 months</text>
   <text x="83.0" y="267" class="small" text-anchor="middle">next <tspan style="fill:#38BDF8">▸</tspan> 2,500</text>
@@ -82,15 +82,15 @@
   </g>
   <circle cx="229.8" cy="148" r="36" fill="none" stroke="#A78BFA" stroke-width="1.2" class="sonar" style="animation-delay:0.45s"/>
   <circle cx="229.8" cy="148" r="44" fill="#A78BFA" fill-opacity=".05" stroke="#A78BFA" stroke-width="5" stroke-linecap="round"
-          stroke-dasharray="276.5" style="stroke-dashoffset:119.9; animation-delay:0.37s"
+          stroke-dasharray="276.5" style="stroke-dashoffset:119.2; animation-delay:0.37s"
           transform="rotate(-90 229.8 148)" class="arc" filter="url(#glow)" opacity="1"/>
   <g opacity="1">
-    <circle cx="212.0" cy="188.2" r="3.2" fill="#FFFFFF" class="tip" style="animation-delay:1.67s"/>
-    <circle cx="212.0" cy="188.2" r="4" fill="none" stroke="#A78BFA" stroke-width="1.5" class="ping" style="animation-delay:1.97s"/>
+    <circle cx="211.4" cy="188.0" r="3.2" fill="#FFFFFF" class="tip" style="animation-delay:1.67s"/>
+    <circle cx="211.4" cy="188.0" r="4" fill="none" stroke="#A78BFA" stroke-width="1.5" class="ping" style="animation-delay:1.97s"/>
   </g>
   <circle cx="229.8" cy="148" r="21" fill="#060B18" fill-opacity=".75"/>
-  <g clip-path="url(#cnt1)"><g class="count" style="--h:180px;animation-delay:0.37s"><text x="229.8" y="156" class="val" text-anchor="middle">1,416</text><text x="229.8" y="126" class="val" text-anchor="middle">1,180</text><text x="229.8" y="96" class="val" text-anchor="middle">944</text><text x="229.8" y="66" class="val" text-anchor="middle">708</text><text x="229.8" y="36" class="val" text-anchor="middle">472</text><text x="229.8" y="6" class="val" text-anchor="middle">236</text><text x="229.8" y="-24" class="val" text-anchor="middle">0</text></g></g>
-  <path d="M229.8,104.0 A44,44 0 1 1 212.0,188.2" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" pathLength="100" class="charge" style="animation-delay:2.72s" filter="url(#glow)"/>
+  <g clip-path="url(#cnt1)"><g class="count" style="--h:180px;animation-delay:0.37s"><text x="229.8" y="156" class="val" text-anchor="middle">1,422</text><text x="229.8" y="126" class="val" text-anchor="middle">1,185</text><text x="229.8" y="96" class="val" text-anchor="middle">948</text><text x="229.8" y="66" class="val" text-anchor="middle">711</text><text x="229.8" y="36" class="val" text-anchor="middle">474</text><text x="229.8" y="6" class="val" text-anchor="middle">237</text><text x="229.8" y="-24" class="val" text-anchor="middle">0</text></g></g>
+  <path d="M229.8,104.0 A44,44 0 1 1 211.4,188.0" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" pathLength="100" class="charge" style="animation-delay:2.72s" filter="url(#glow)"/>
   <text x="229.8" y="234" class="lbl glitch" text-anchor="middle" style="fill:#E8EEF9;animation-delay:4.3s">COMMITS</text>
   <text x="229.8" y="251" class="small" text-anchor="middle">last 12 months</text>
   <text x="229.8" y="267" class="small" text-anchor="middle">next <tspan style="fill:#A78BFA">▸</tspan> 2,500</text>
@@ -108,15 +108,15 @@
   </g>
   <circle cx="376.6" cy="148" r="36" fill="none" stroke="#E879F9" stroke-width="1.2" class="sonar" style="animation-delay:0.90s"/>
   <circle cx="376.6" cy="148" r="44" fill="#E879F9" fill-opacity=".05" stroke="#E879F9" stroke-width="5" stroke-linecap="round"
-          stroke-dasharray="276.5" style="stroke-dashoffset:11.1; animation-delay:0.49s"
+          stroke-dasharray="276.5" style="stroke-dashoffset:5.5; animation-delay:0.49s"
           transform="rotate(-90 376.6 148)" class="arc" filter="url(#glow)" opacity="1"/>
   <g opacity="1">
-    <circle cx="365.7" cy="105.4" r="3.2" fill="#FFFFFF" class="tip" style="animation-delay:1.79s"/>
-    <circle cx="365.7" cy="105.4" r="4" fill="none" stroke="#E879F9" stroke-width="1.5" class="ping" style="animation-delay:2.09s"/>
+    <circle cx="371.1" cy="104.3" r="3.2" fill="#FFFFFF" class="tip" style="animation-delay:1.79s"/>
+    <circle cx="371.1" cy="104.3" r="4" fill="none" stroke="#E879F9" stroke-width="1.5" class="ping" style="animation-delay:2.09s"/>
   </g>
   <circle cx="376.6" cy="148" r="21" fill="#060B18" fill-opacity=".75"/>
-  <g clip-path="url(#cnt2)"><g class="count" style="--h:180px;animation-delay:0.49s"><text x="376.6" y="156" class="val" text-anchor="middle">48</text><text x="376.6" y="126" class="val" text-anchor="middle">40</text><text x="376.6" y="96" class="val" text-anchor="middle">32</text><text x="376.6" y="66" class="val" text-anchor="middle">24</text><text x="376.6" y="36" class="val" text-anchor="middle">16</text><text x="376.6" y="6" class="val" text-anchor="middle">8</text><text x="376.6" y="-24" class="val" text-anchor="middle">0</text></g></g>
-  <path d="M376.6,104.0 A44,44 0 1 1 365.7,105.4" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" pathLength="100" class="charge" style="animation-delay:3.19s" filter="url(#glow)"/>
+  <g clip-path="url(#cnt2)"><g class="count" style="--h:180px;animation-delay:0.49s"><text x="376.6" y="156" class="val" text-anchor="middle">49</text><text x="376.6" y="126" class="val" text-anchor="middle">41</text><text x="376.6" y="96" class="val" text-anchor="middle">33</text><text x="376.6" y="66" class="val" text-anchor="middle">24</text><text x="376.6" y="36" class="val" text-anchor="middle">16</text><text x="376.6" y="6" class="val" text-anchor="middle">8</text><text x="376.6" y="-24" class="val" text-anchor="middle">0</text></g></g>
+  <path d="M376.6,104.0 A44,44 0 1 1 371.1,104.3" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" pathLength="100" class="charge" style="animation-delay:3.19s" filter="url(#glow)"/>
   <text x="376.6" y="234" class="lbl glitch" text-anchor="middle" style="fill:#E8EEF9;animation-delay:5.6s">ACTIVE DAYS</text>
   <text x="376.6" y="251" class="small" text-anchor="middle">last 12 months</text>
   <text x="376.6" y="267" class="small" text-anchor="middle">next <tspan style="fill:#E879F9">▸</tspan> 50</text>

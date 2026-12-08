@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="350" viewBox="0 0 900 350" role="img" aria-label="Commits by hour of day (IST): 687 commits, busiest hour 18:00">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="350" viewBox="0 0 900 350" role="img" aria-label="Commits by hour of day (IST): 693 commits, busiest hour 18:00">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#060B18"/><stop offset="1" stop-color="#0C1630"/></linearGradient>
   <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#FFFFFF" stroke-opacity=".03"/></pattern>
@@ -67,7 +67,7 @@
 <path d="M245.6,254.2 A66.36067977499789,66.36067977499789 0 0 1 234.8,262.5 L222.0,241.8 A42,42 0 0 0 228.9,236.5 Z" fill="#FBBF24" fill-opacity="0.8" class="bloom" style="animation-delay:0.56s"><title>09:00–09:59 · 15 commits</title></path>
 <path d="M228.2,258.1 A59.27525231651947,59.27525231651947 0 0 1 216.9,262.8 L212.0,246.2 A42,42 0 0 0 220.0,242.9 Z" fill="#FBBF24" fill-opacity="0.8" class="bloom" style="animation-delay:0.60s"><title>10:00–10:59 · 7 commits</title></path>
 <path d="M214.4,266.6 A62.25741858350554,62.25741858350554 0 0 1 201.7,268.2 L201.2,248.0 A42,42 0 0 0 209.7,246.9 Z" fill="#FBBF24" fill-opacity="0.8" class="bloom" style="animation-delay:0.64s"><title>11:00–11:59 · 10 commits</title></path>
-<path d="M198.0,277.1 A71.0801280154532,71.0801280154532 0 0 1 183.5,275.1 L190.3,246.9 A42,42 0 0 0 198.8,248.0 Z" fill="#A3E635" fill-opacity="0.8" class="bloom" style="animation-delay:0.68s"><title>12:00–12:59 · 22 commits</title></path>
+<path d="M197.9,280.5 A74.55050463303894,74.55050463303894 0 0 1 182.7,278.5 L190.3,246.9 A42,42 0 0 0 198.8,248.0 Z" fill="#A3E635" fill-opacity="0.8" class="bloom" style="animation-delay:0.68s"><title>12:00–12:59 · 28 commits</title></path>
 <path d="M177.7,280.9 A78.15650255319866,78.15650255319866 0 0 1 162.8,274.8 L180.0,242.9 A42,42 0 0 0 188.0,246.2 Z" fill="#A3E635" fill-opacity="0.8" class="bloom" style="animation-delay:0.72s"><title>13:00–13:59 · 35 commits</title></path>
 <path d="M168.4,257.4 A60.329931618554525,60.329931618554525 0 0 1 158.5,249.8 L171.1,236.5 A42,42 0 0 0 178.0,241.8 Z" fill="#A3E635" fill-opacity="0.8" class="bloom" style="animation-delay:0.76s"><title>14:00–14:59 · 8 commits</title></path>
 <path d="M153.5,250.0 A64.0,64.0 0 0 1 145.5,239.5 L164.2,228.0 A42,42 0 0 0 169.5,234.9 Z" fill="#A3E635" fill-opacity="0.8" class="bloom" style="animation-delay:0.80s"><title>15:00–15:59 · 12 commits</title></path>
@@ -81,7 +81,7 @@
 <path d="M150.8,115.0 A103.4418483337567,103.4418483337567 0 0 1 170.4,106.9 L188.0,165.8 A42,42 0 0 0 180.0,169.1 Z" fill="#E879F9" fill-opacity="0.8" class="bloom" style="animation-delay:1.08s"><title>22:00–22:59 · 106 commits</title></path>
 <path d="M180.7,125.1 A83.15780041490243,83.15780041490243 0 0 1 197.7,122.9 L198.8,164.0 A42,42 0 0 0 190.3,165.1 Z" fill="#E879F9" fill-opacity="0.8" class="bloom" style="animation-delay:1.12s"><title>23:00–23:59 · 46 commits</title></path>
 <circle cx="200" cy="206" r="36" fill="#060B18" stroke="#1C2A48"/>
-<defs><clipPath id="ck"><rect x="165.0" y="189.0" width="70" height="25.0"/></clipPath></defs><g clip-path="url(#ck)"><g class="cup" style="--h:204px;animation-delay:0.50s"><text x="200.0" y="208.0" class="val" text-anchor="middle" style="font-size:20px">687</text><text x="200.0" y="174.0" class="val" text-anchor="middle" style="font-size:20px">572</text><text x="200.0" y="140.0" class="val" text-anchor="middle" style="font-size:20px">458</text><text x="200.0" y="106.0" class="val" text-anchor="middle" style="font-size:20px">344</text><text x="200.0" y="72.0" class="val" text-anchor="middle" style="font-size:20px">229</text><text x="200.0" y="38.0" class="val" text-anchor="middle" style="font-size:20px">114</text><text x="200.0" y="4.0" class="val" text-anchor="middle" style="font-size:20px">0</text></g></g>
+<defs><clipPath id="ck"><rect x="165.0" y="189.0" width="70" height="25.0"/></clipPath></defs><g clip-path="url(#ck)"><g class="cup" style="--h:204px;animation-delay:0.50s"><text x="200.0" y="208.0" class="val" text-anchor="middle" style="font-size:20px">693</text><text x="200.0" y="174.0" class="val" text-anchor="middle" style="font-size:20px">578</text><text x="200.0" y="140.0" class="val" text-anchor="middle" style="font-size:20px">462</text><text x="200.0" y="106.0" class="val" text-anchor="middle" style="font-size:20px">346</text><text x="200.0" y="72.0" class="val" text-anchor="middle" style="font-size:20px">231</text><text x="200.0" y="38.0" class="val" text-anchor="middle" style="font-size:20px">115</text><text x="200.0" y="4.0" class="val" text-anchor="middle" style="font-size:20px">0</text></g></g>
 <g class="orbit2"><circle cx="200" cy="88" r="3.5" fill="#A3E635" filter="url(#glow)"/></g>
 <text x="200" y="224" class="small" text-anchor="middle">commits</text>
 <rect x="470" y="95" width="9" height="9" rx="2" fill="#A78BFA"/>
@@ -98,13 +98,13 @@
 <clipPath id="bb1"><rect x="470" y="164" width="38.8" height="8" rx="4"/></clipPath><g clip-path="url(#bb1)"><rect x="410" y="164" width="60" height="8" fill="url(#bshim)" class="bshim" style="--w:99px;animation-delay:1.75s"/></g>
 <rect x="470" y="195" width="9" height="9" rx="2" fill="#A3E635"/>
 <text x="486" y="204" class="lbl" style="fill:#8A97B4">AFTERNOON <tspan style="fill:#4A5A7E">12–18</tspan></text>
-<text x="860" y="204" class="small" text-anchor="end" style="fill:#E8EEF9">15%  <tspan style="fill:#8A97B4">103</tspan></text>
+<text x="860" y="204" class="small" text-anchor="end" style="fill:#E8EEF9">16%  <tspan style="fill:#8A97B4">109</tspan></text>
 <rect x="470" y="214" width="390" height="8" rx="4" fill="#0E1730" stroke="#1C2A48" stroke-width=".6"/>
-<rect x="470" y="214" width="93.0" height="8" rx="4" fill="#A3E635" fill-opacity="0.8" class="grow" style="animation-delay:0.74s"/>
-<clipPath id="bb2"><rect x="470" y="214" width="93.0" height="8" rx="4"/></clipPath><g clip-path="url(#bb2)"><rect x="410" y="214" width="60" height="8" fill="url(#bshim)" class="bshim" style="--w:153px;animation-delay:2.10s"/></g>
+<rect x="470" y="214" width="98.4" height="8" rx="4" fill="#A3E635" fill-opacity="0.8" class="grow" style="animation-delay:0.74s"/>
+<clipPath id="bb2"><rect x="470" y="214" width="98.4" height="8" rx="4"/></clipPath><g clip-path="url(#bb2)"><rect x="410" y="214" width="60" height="8" fill="url(#bshim)" class="bshim" style="--w:158px;animation-delay:2.10s"/></g>
 <rect x="470" y="245" width="9" height="9" rx="2" fill="#E879F9"/>
 <text x="486" y="254" class="lbl" style="fill:#E8EEF9">EVENING <tspan style="fill:#4A5A7E">18–24</tspan></text>
-<text x="860" y="254" class="small" text-anchor="end" style="fill:#E8EEF9">63%  <tspan style="fill:#8A97B4">432</tspan></text>
+<text x="860" y="254" class="small" text-anchor="end" style="fill:#E8EEF9">62%  <tspan style="fill:#8A97B4">432</tspan></text>
 <rect x="470" y="264" width="390" height="8" rx="4" fill="#0E1730" stroke="#1C2A48" stroke-width=".6"/>
 <rect x="470" y="264" width="390.0" height="8" rx="4" fill="#E879F9" fill-opacity="1" class="grow" style="animation-delay:0.86s" filter="url(#glow)"/>
 <clipPath id="bb3"><rect x="470" y="264" width="390.0" height="8" rx="4"/></clipPath><g clip-path="url(#bb3)"><rect x="410" y="264" width="60" height="8" fill="url(#bshim)" class="bshim" style="--w:450px;animation-delay:2.45s"/></g>

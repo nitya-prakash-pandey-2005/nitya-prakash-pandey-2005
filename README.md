@@ -93,11 +93,12 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 ## ⚡ Recent activity
 
 <!-- AUTO:ACTIVITY:START -->
-<img src="./profile/feed.svg" width="100%" alt="Recent activity: commit forgebench 1 day ago; commit forgebench 3 days ago; commit shrutismriti 1 week ago; commit tds-maze-site 1 week ago; commit shrutismriti 1 week ago; commit shrutismriti 1 week ago; commit apni-awaaz 3 weeks ago; commit pukaar 3 weeks ago"/>
+<img src="./profile/feed.svg" width="100%" alt="Recent activity: commit forgebench 45 minutes ago; commit forgebench 1 day ago; commit forgebench 3 days ago; commit shrutismriti 1 week ago; commit tds-maze-site 1 week ago; commit shrutismriti 1 week ago; commit shrutismriti 1 week ago; commit apni-awaaz 3 weeks ago"/>
 
 <details>
 <summary><b>Event log with links</b></summary>
 
+- **6 commits** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): README: drop date from headline numbers heading [`6f6a7a7`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/6f6a7a7c4eee9f3c5908e45cca75b5540e31fa5d) <sub>45 minutes ago</sub>
 - **12 commits** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): Idea deck: Harbor click tasks and codebase run [`9a1f8e8`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/9a1f8e8dd8f0db72cfa791fc56cf08176c1b5924) <sub>1 day ago</sub>
 - **1 commit** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): ForgeBench: proof-carrying coding task factory [`12b595e`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/12b595eda2bd736cbcc1594c45e8545f051b9e93) <sub>3 days ago</sub>
 - **7 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): docs: deck links the demo video [`e351b5b`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/e351b5bfef421b6503a704101f2731bd6a86e54c) <sub>1 week ago</sub>
@@ -105,7 +106,6 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 - **4 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): fix(deck): print-safe highlight boxes and numbers; build refuses CSS … [`85d1321`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/85d1321034a339cdbd3bfa59de477a5dc50bdcac) <sub>1 week ago</sub>
 - **16 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): Merge GitHub&#x27;s initial commit (keep the project&#x27;s MIT licence and not… [`0e55848`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/0e55848ca2b051eadeb80781b144624e9aa0dc14) <sub>1 week ago</sub>
 - **1 commit** to [apni-awaaz](https://github.com/nitya-prakash-pandey-2005/apni-awaaz): chore(meta): describe Evon v3.3 as supported, not used; the demos run… [`66a3a2c`](https://github.com/nitya-prakash-pandey-2005/apni-awaaz/commit/66a3a2c4a6fd92eee2c45da85879e5fb0a65eee2) <sub>3 weeks ago</sub>
-- **1 commit** to [pukaar](https://github.com/nitya-prakash-pandey-2005/pukaar): chore(meta): describe Evon v3.3 as supported, not used; the demos run… [`1437846`](https://github.com/nitya-prakash-pandey-2005/pukaar/commit/1437846e47d3a22a584d7a5fe47bc507e7b2dc69) <sub>3 weeks ago</sub>
 
 </details>
 <!-- AUTO:ACTIVITY:END -->
@@ -118,6 +118,6 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 
 <div align="center">
 <!-- AUTO:UPDATED:START -->
-<sub>Auto-refreshed by GitHub Actions on 08 Dec 2026, 04:23 IST</sub>
+<sub>Auto-refreshed by GitHub Actions on 08 Dec 2026, 13:43 IST</sub>
 <!-- AUTO:UPDATED:END -->
 </div>
