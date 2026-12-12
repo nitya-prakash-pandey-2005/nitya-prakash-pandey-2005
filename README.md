@@ -93,12 +93,12 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 ## ⚡ Recent activity
 
 <!-- AUTO:ACTIVITY:START -->
-<img src="./profile/feed.svg" width="100%" alt="Recent activity: commit forgebench 3 days ago; commit forgebench 5 days ago; commit forgebench 1 week ago; commit tds-maze-site 1 week ago; commit apni-awaaz 1 month ago; commit pukaar 1 month ago; commit dadi-vs-scammers 1 month ago; commit apni-awaaz 1 month ago"/>
+<img src="./profile/feed.svg" width="100%" alt="Recent activity: commit forgebench 4 days ago; commit forgebench 5 days ago; commit forgebench 1 week ago; commit tds-maze-site 1 week ago; commit apni-awaaz 1 month ago; commit pukaar 1 month ago; commit dadi-vs-scammers 1 month ago; commit apni-awaaz 1 month ago"/>
 
 <details>
 <summary><b>Event log with links</b></summary>
 
-- **6 commits** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): README: drop date from headline numbers heading [`6f6a7a7`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/6f6a7a7c4eee9f3c5908e45cca75b5540e31fa5d) <sub>3 days ago</sub>
+- **6 commits** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): README: drop date from headline numbers heading [`6f6a7a7`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/6f6a7a7c4eee9f3c5908e45cca75b5540e31fa5d) <sub>4 days ago</sub>
 - **12 commits** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): Idea deck: Harbor click tasks and codebase run [`9a1f8e8`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/9a1f8e8dd8f0db72cfa791fc56cf08176c1b5924) <sub>5 days ago</sub>
 - **1 commit** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): ForgeBench: proof-carrying coding task factory [`12b595e`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/12b595eda2bd736cbcc1594c45e8545f051b9e93) <sub>1 week ago</sub>
 - **13 commits** to [tds-maze-site](https://github.com/nitya-prakash-pandey-2005/tds-maze-site): by-item 14 [`7a7b7bc`](https://github.com/nitya-prakash-pandey-2005/tds-maze-site/commit/7a7b7bc774d0622094b636b2fade6b3895da282d) <sub>1 week ago</sub>
@@ -118,6 +118,6 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 
 <div align="center">
 <!-- AUTO:UPDATED:START -->
-<sub>Auto-refreshed by GitHub Actions on 12 Dec 2026, 02:25 IST</sub>
+<sub>Auto-refreshed by GitHub Actions on 12 Dec 2026, 16:38 IST</sub>
 <!-- AUTO:UPDATED:END -->
 </div>
