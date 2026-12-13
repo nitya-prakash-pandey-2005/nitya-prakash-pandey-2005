@@ -71,8 +71,8 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 <a href="https://github.com/nitya-prakash-pandey-2005/AgroSkin-AI"><img src="./profile/projects/04.svg" width="49%" alt="AgroSkin-AI: AI-powered skin disease detection system for rural healthcare using computer vision and deep learning."/></a>
 </p>
 <p>
-<a href="https://github.com/nitya-prakash-pandey-2005/forgebench"><img src="./profile/projects/05.svg" width="49%" alt="forgebench: Proof-carrying coding task factory: mints realistic software tasks (requirements, reference solution, hidden tests) from any codebase and proves each one — fail-to-pass/pass-to-pass tests, mutation-scored tests, re-validated variants, local-LLM calibration and a byte-reproducible SWE-bench-style export."/></a>
-<a href="https://github.com/nitya-prakash-pandey-2005/Agri-Shield"><img src="./profile/projects/06.svg" width="49%" alt="Agri-Shield: no description yet"/></a>
+<a href="https://github.com/nitya-prakash-pandey-2005/shrutismriti"><img src="./profile/projects/05.svg" width="49%" alt="shrutismriti: Voice-first hearing and memory check for Indian elders who cannot read. WHO ICOPE + digits-in-noise + 10/66 word list, by voice in 22 Indian languages. Built on Wispr Flow. Awareness check, not a diagnosis."/></a>
+<a href="https://github.com/nitya-prakash-pandey-2005/forgebench"><img src="./profile/projects/06.svg" width="49%" alt="forgebench: Proof-carrying coding task factory: mints realistic software tasks (requirements, reference solution, hidden tests) from any codebase and proves each one — fail-to-pass/pass-to-pass tests, mutation-scored tests, re-validated variants, local-LLM calibration and a byte-reproducible SWE-bench-style export."/></a>
 </p>
 <!-- AUTO:PROJECTS:END -->
 
@@ -93,19 +93,19 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 ## ⚡ Recent activity
 
 <!-- AUTO:ACTIVITY:START -->
-<img src="./profile/feed.svg" width="100%" alt="Recent activity: commit forgebench 4 days ago; commit forgebench 6 days ago; commit forgebench 1 week ago; commit tds-maze-site 1 week ago; commit apni-awaaz 1 month ago; commit pukaar 1 month ago; commit dadi-vs-scammers 1 month ago; commit apni-awaaz 1 month ago"/>
+<img src="./profile/feed.svg" width="100%" alt="Recent activity: commit shrutismriti 4 hours ago; commit shrutismriti 23 hours ago; commit shrutismriti 2 days ago; commit forgebench 5 days ago; commit forgebench 6 days ago; commit forgebench 1 week ago; commit tds-maze-site 2 weeks ago; launch shrutismriti 2 weeks ago"/>
 
 <details>
 <summary><b>Event log with links</b></summary>
 
-- **6 commits** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): README: drop date from headline numbers heading [`6f6a7a7`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/6f6a7a7c4eee9f3c5908e45cca75b5540e31fa5d) <sub>4 days ago</sub>
+- **53 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): One-minute cuts of both demo films (?short=1), for a five-minute pitch [`14f9c65`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/14f9c65941165ce5154a5a7ef9e021776f1c77d4) <sub>4 hours ago</sub>
+- **19 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): feat(core): one agent team for every app; Sound Chess; platform page,… [`79d41f4`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/79d41f43a1f412bb06e61b45b4f971b27bba3f81) <sub>23 hours ago</sub>
+- **21 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): fix: SOS sends once, keys ignore the phone&#x27;s own voice, hum falls bac… [`0a7e75f`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/0a7e75fef3bd8ea49a274129334f9f2498b512c9) <sub>2 days ago</sub>
+- **6 commits** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): README: drop date from headline numbers heading [`6f6a7a7`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/6f6a7a7c4eee9f3c5908e45cca75b5540e31fa5d) <sub>5 days ago</sub>
 - **12 commits** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): Idea deck: Harbor click tasks and codebase run [`9a1f8e8`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/9a1f8e8dd8f0db72cfa791fc56cf08176c1b5924) <sub>6 days ago</sub>
 - **1 commit** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): ForgeBench: proof-carrying coding task factory [`12b595e`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/12b595eda2bd736cbcc1594c45e8545f051b9e93) <sub>1 week ago</sub>
-- **13 commits** to [tds-maze-site](https://github.com/nitya-prakash-pandey-2005/tds-maze-site): by-item 14 [`7a7b7bc`](https://github.com/nitya-prakash-pandey-2005/tds-maze-site/commit/7a7b7bc774d0622094b636b2fade6b3895da282d) <sub>1 week ago</sub>
-- **1 commit** to [apni-awaaz](https://github.com/nitya-prakash-pandey-2005/apni-awaaz): chore(meta): describe Evon v3.3 as supported, not used; the demos run… [`66a3a2c`](https://github.com/nitya-prakash-pandey-2005/apni-awaaz/commit/66a3a2c4a6fd92eee2c45da85879e5fb0a65eee2) <sub>1 month ago</sub>
-- **1 commit** to [pukaar](https://github.com/nitya-prakash-pandey-2005/pukaar): chore(meta): describe Evon v3.3 as supported, not used; the demos run… [`1437846`](https://github.com/nitya-prakash-pandey-2005/pukaar/commit/1437846e47d3a22a584d7a5fe47bc507e7b2dc69) <sub>1 month ago</sub>
-- **1 commit** to [dadi-vs-scammers](https://github.com/nitya-prakash-pandey-2005/dadi-vs-scammers): chore(meta): describe Evon v3.3 as supported, not used; the demos run… [`7143d94`](https://github.com/nitya-prakash-pandey-2005/dadi-vs-scammers/commit/7143d9422033c79e710083b77f88aa85b9646b81) <sub>1 month ago</sub>
-- **80 commits** to [apni-awaaz](https://github.com/nitya-prakash-pandey-2005/apni-awaaz): docs: add the demo videos link (Google Drive) to README, pitch PDFs a… [`956ac5f`](https://github.com/nitya-prakash-pandey-2005/apni-awaaz/commit/956ac5f890c32d5ba23da536759fa1e889bb5e75) <sub>1 month ago</sub>
+- **13 commits** to [tds-maze-site](https://github.com/nitya-prakash-pandey-2005/tds-maze-site): by-item 14 [`7a7b7bc`](https://github.com/nitya-prakash-pandey-2005/tds-maze-site/commit/7a7b7bc774d0622094b636b2fade6b3895da282d) <sub>2 weeks ago</sub>
+- **Launch** · [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti) · Open-sourced <sub>2 weeks ago</sub>
 
 </details>
 <!-- AUTO:ACTIVITY:END -->
@@ -118,6 +118,6 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 
 <div align="center">
 <!-- AUTO:UPDATED:START -->
-<sub>Auto-refreshed by GitHub Actions on 13 Dec 2026, 08:27 IST</sub>
+<sub>Auto-refreshed by GitHub Actions on 13 Dec 2026, 23:17 IST</sub>
 <!-- AUTO:UPDATED:END -->
 </div>
