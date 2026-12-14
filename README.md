@@ -93,16 +93,16 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 ## ⚡ Recent activity
 
 <!-- AUTO:ACTIVITY:START -->
-<img src="./profile/feed.svg" width="100%" alt="Recent activity: commit shrutismriti 4 hours ago; commit shrutismriti 23 hours ago; commit shrutismriti 2 days ago; commit forgebench 5 days ago; commit forgebench 6 days ago; commit forgebench 1 week ago; commit tds-maze-site 2 weeks ago; launch shrutismriti 2 weeks ago"/>
+<img src="./profile/feed.svg" width="100%" alt="Recent activity: commit shrutismriti 18 hours ago; commit shrutismriti 1 day ago; commit shrutismriti 2 days ago; commit forgebench 6 days ago; commit forgebench 1 week ago; commit forgebench 1 week ago; commit tds-maze-site 2 weeks ago; launch shrutismriti 2 weeks ago"/>
 
 <details>
 <summary><b>Event log with links</b></summary>
 
-- **53 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): One-minute cuts of both demo films (?short=1), for a five-minute pitch [`14f9c65`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/14f9c65941165ce5154a5a7ef9e021776f1c77d4) <sub>4 hours ago</sub>
-- **19 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): feat(core): one agent team for every app; Sound Chess; platform page,… [`79d41f4`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/79d41f43a1f412bb06e61b45b4f971b27bba3f81) <sub>23 hours ago</sub>
+- **53 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): One-minute cuts of both demo films (?short=1), for a five-minute pitch [`14f9c65`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/14f9c65941165ce5154a5a7ef9e021776f1c77d4) <sub>18 hours ago</sub>
+- **19 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): feat(core): one agent team for every app; Sound Chess; platform page,… [`79d41f4`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/79d41f43a1f412bb06e61b45b4f971b27bba3f81) <sub>1 day ago</sub>
 - **21 commits** to [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti): fix: SOS sends once, keys ignore the phone&#x27;s own voice, hum falls bac… [`0a7e75f`](https://github.com/nitya-prakash-pandey-2005/shrutismriti/commit/0a7e75fef3bd8ea49a274129334f9f2498b512c9) <sub>2 days ago</sub>
-- **6 commits** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): README: drop date from headline numbers heading [`6f6a7a7`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/6f6a7a7c4eee9f3c5908e45cca75b5540e31fa5d) <sub>5 days ago</sub>
-- **12 commits** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): Idea deck: Harbor click tasks and codebase run [`9a1f8e8`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/9a1f8e8dd8f0db72cfa791fc56cf08176c1b5924) <sub>6 days ago</sub>
+- **6 commits** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): README: drop date from headline numbers heading [`6f6a7a7`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/6f6a7a7c4eee9f3c5908e45cca75b5540e31fa5d) <sub>6 days ago</sub>
+- **12 commits** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): Idea deck: Harbor click tasks and codebase run [`9a1f8e8`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/9a1f8e8dd8f0db72cfa791fc56cf08176c1b5924) <sub>1 week ago</sub>
 - **1 commit** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): ForgeBench: proof-carrying coding task factory [`12b595e`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/12b595eda2bd736cbcc1594c45e8545f051b9e93) <sub>1 week ago</sub>
 - **13 commits** to [tds-maze-site](https://github.com/nitya-prakash-pandey-2005/tds-maze-site): by-item 14 [`7a7b7bc`](https://github.com/nitya-prakash-pandey-2005/tds-maze-site/commit/7a7b7bc774d0622094b636b2fade6b3895da282d) <sub>2 weeks ago</sub>
 - **Launch** · [shrutismriti](https://github.com/nitya-prakash-pandey-2005/shrutismriti) · Open-sourced <sub>2 weeks ago</sub>
@@ -118,6 +118,6 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 
 <div align="center">
 <!-- AUTO:UPDATED:START -->
-<sub>Auto-refreshed by GitHub Actions on 13 Dec 2026, 23:17 IST</sub>
+<sub>Auto-refreshed by GitHub Actions on 14 Dec 2026, 13:26 IST</sub>
 <!-- AUTO:UPDATED:END -->
 </div>
