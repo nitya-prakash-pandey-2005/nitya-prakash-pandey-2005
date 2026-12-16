@@ -71,8 +71,8 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 <a href="https://github.com/nitya-prakash-pandey-2005/AgroSkin-AI"><img src="./profile/projects/04.svg" width="49%" alt="AgroSkin-AI: AI-powered skin disease detection system for rural healthcare using computer vision and deep learning."/></a>
 </p>
 <p>
-<a href="https://github.com/nitya-prakash-pandey-2005/forgebench"><img src="./profile/projects/05.svg" width="49%" alt="forgebench: Proof-carrying coding task factory: mints realistic software tasks (requirements, reference solution, hidden tests) from any codebase and proves each one — fail-to-pass/pass-to-pass tests, mutation-scored tests, re-validated variants, local-LLM calibration and a byte-reproducible SWE-bench-style export."/></a>
-<a href="https://github.com/nitya-prakash-pandey-2005/Agri-Shield"><img src="./profile/projects/06.svg" width="49%" alt="Agri-Shield: no description yet"/></a>
+<a href="https://github.com/nitya-prakash-pandey-2005/dl-genai-project-26-t3"><img src="./profile/projects/05.svg" width="49%" alt="dl-genai-project-26-t3: End-to-End Industrial Strip Defect Segmentation using PyTorch, U-Net, and Pretrained Backbones | DL &amp; GenAI Project (T3-2026) | Roll No: 24f1001238"/></a>
+<a href="https://github.com/nitya-prakash-pandey-2005/forgebench"><img src="./profile/projects/06.svg" width="49%" alt="forgebench: Proof-carrying coding task factory: mints realistic software tasks (requirements, reference solution, hidden tests) from any codebase and proves each one — fail-to-pass/pass-to-pass tests, mutation-scored tests, re-validated variants, local-LLM calibration and a byte-reproducible SWE-bench-style export."/></a>
 </p>
 <!-- AUTO:PROJECTS:END -->
 
@@ -93,19 +93,19 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 ## ⚡ Recent activity
 
 <!-- AUTO:ACTIVITY:START -->
-<img src="./profile/feed.svg" width="100%" alt="Recent activity: commit forgebench 6 days ago; commit forgebench 1 week ago; commit forgebench 1 week ago; commit tds-maze-site 2 weeks ago; commit apni-awaaz 1 month ago; commit pukaar 1 month ago; commit dadi-vs-scammers 1 month ago; commit apni-awaaz 1 month ago"/>
+<img src="./profile/feed.svg" width="100%" alt="Recent activity: commit dl-genai-project-26-t3 5 days ago; commit forgebench 1 week ago; commit forgebench 1 week ago; commit forgebench 1 week ago; commit dl-genai-project-26-t3 2 weeks ago; commit dl-genai-project-26-t3 2 weeks ago; commit tds-maze-site 2 weeks ago; commit dl-genai-project-26-t3 2 weeks ago"/>
 
 <details>
 <summary><b>Event log with links</b></summary>
 
-- **6 commits** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): README: drop date from headline numbers heading [`6f6a7a7`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/6f6a7a7c4eee9f3c5908e45cca75b5540e31fa5d) <sub>6 days ago</sub>
+- **1 commit** to [dl-genai-project-26-t3](https://github.com/nitya-prakash-pandey-2005/dl-genai-project-26-t3): Final report renamed to 24f1001238_DG_T32026.pdf (instructor&#x27;s naming… [`191240c`](https://github.com/nitya-prakash-pandey-2005/dl-genai-project-26-t3/commit/191240c384bee778febfbcd8df96f675f3c78914) <sub>5 days ago</sub>
+- **6 commits** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): README: drop date from headline numbers heading [`6f6a7a7`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/6f6a7a7c4eee9f3c5908e45cca75b5540e31fa5d) <sub>1 week ago</sub>
 - **12 commits** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): Idea deck: Harbor click tasks and codebase run [`9a1f8e8`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/9a1f8e8dd8f0db72cfa791fc56cf08176c1b5924) <sub>1 week ago</sub>
 - **1 commit** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): ForgeBench: proof-carrying coding task factory [`12b595e`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/12b595eda2bd736cbcc1594c45e8545f051b9e93) <sub>1 week ago</sub>
+- **3 commits** to [dl-genai-project-26-t3](https://github.com/nitya-prakash-pandey-2005/dl-genai-project-26-t3): Final notebook: architecture figures stored in the notebook [`279b53e`](https://github.com/nitya-prakash-pandey-2005/dl-genai-project-26-t3/commit/279b53e3afab0967f2dd49d5af7ec874e52321eb) <sub>2 weeks ago</sub>
+- **7 commits** to [dl-genai-project-26-t3](https://github.com/nitya-prakash-pandey-2005/dl-genai-project-26-t3): Space app redesign: ten sections, temper gradient theme, anime.js ani… [`10a455c`](https://github.com/nitya-prakash-pandey-2005/dl-genai-project-26-t3/commit/10a455c1d20e846fc00eb2065ff03c02744c0f74) <sub>2 weeks ago</sub>
 - **13 commits** to [tds-maze-site](https://github.com/nitya-prakash-pandey-2005/tds-maze-site): by-item 14 [`7a7b7bc`](https://github.com/nitya-prakash-pandey-2005/tds-maze-site/commit/7a7b7bc774d0622094b636b2fade6b3895da282d) <sub>2 weeks ago</sub>
-- **1 commit** to [apni-awaaz](https://github.com/nitya-prakash-pandey-2005/apni-awaaz): chore(meta): describe Evon v3.3 as supported, not used; the demos run… [`66a3a2c`](https://github.com/nitya-prakash-pandey-2005/apni-awaaz/commit/66a3a2c4a6fd92eee2c45da85879e5fb0a65eee2) <sub>1 month ago</sub>
-- **1 commit** to [pukaar](https://github.com/nitya-prakash-pandey-2005/pukaar): chore(meta): describe Evon v3.3 as supported, not used; the demos run… [`1437846`](https://github.com/nitya-prakash-pandey-2005/pukaar/commit/1437846e47d3a22a584d7a5fe47bc507e7b2dc69) <sub>1 month ago</sub>
-- **1 commit** to [dadi-vs-scammers](https://github.com/nitya-prakash-pandey-2005/dadi-vs-scammers): chore(meta): describe Evon v3.3 as supported, not used; the demos run… [`7143d94`](https://github.com/nitya-prakash-pandey-2005/dadi-vs-scammers/commit/7143d9422033c79e710083b77f88aa85b9646b81) <sub>1 month ago</sub>
-- **80 commits** to [apni-awaaz](https://github.com/nitya-prakash-pandey-2005/apni-awaaz): docs: add the demo videos link (Google Drive) to README, pitch PDFs a… [`956ac5f`](https://github.com/nitya-prakash-pandey-2005/apni-awaaz/commit/956ac5f890c32d5ba23da536759fa1e889bb5e75) <sub>1 month ago</sub>
+- **4 commits** to [dl-genai-project-26-t3](https://github.com/nitya-prakash-pandey-2005/dl-genai-project-26-t3): README: Milestone 5 deliverables (notebook and report) [`be03679`](https://github.com/nitya-prakash-pandey-2005/dl-genai-project-26-t3/commit/be03679b1783572a74565e004522d1051344c3ed) <sub>2 weeks ago</sub>
 
 </details>
 <!-- AUTO:ACTIVITY:END -->
@@ -118,6 +118,6 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 
 <div align="center">
 <!-- AUTO:UPDATED:START -->
-<sub>Auto-refreshed by GitHub Actions on 15 Dec 2026, 10:41 IST</sub>
+<sub>Auto-refreshed by GitHub Actions on 16 Dec 2026, 06:43 IST</sub>
 <!-- AUTO:UPDATED:END -->
 </div>
