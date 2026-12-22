@@ -71,8 +71,8 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 <a href="https://github.com/nitya-prakash-pandey-2005/AgroSkin-AI"><img src="./profile/projects/04.svg" width="49%" alt="AgroSkin-AI: AI-powered skin disease detection system for rural healthcare using computer vision and deep learning."/></a>
 </p>
 <p>
-<a href="https://github.com/nitya-prakash-pandey-2005/Agri-Shield"><img src="./profile/projects/05.svg" width="49%" alt="Agri-Shield: no description yet"/></a>
-<a href="https://github.com/nitya-prakash-pandey-2005/dl-genai-project-26-t3"><img src="./profile/projects/06.svg" width="49%" alt="dl-genai-project-26-t3: End-to-End Industrial Strip Defect Segmentation using PyTorch, U-Net, and Pretrained Backbones | DL &amp; GenAI Project (T3-2026) | Roll No: 24f1001238"/></a>
+<a href="https://github.com/nitya-prakash-pandey-2005/store-signal"><img src="./profile/projects/05.svg" width="49%" alt="store-signal: One store&#x27;s problem, every store&#x27;s signal. An Atlassian Forge app for restaurant chains: a photo or voice note becomes a Jira ticket, a bad batch is held at every store, and the nearest store with safe stock is asked. Rovo agent, MCP and Confluence guides. Codegeist 2026."/></a>
+<a href="https://github.com/nitya-prakash-pandey-2005/Agri-Shield"><img src="./profile/projects/06.svg" width="49%" alt="Agri-Shield: no description yet"/></a>
 </p>
 <!-- AUTO:PROJECTS:END -->
 
@@ -93,19 +93,19 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 ## ⚡ Recent activity
 
 <!-- AUTO:ACTIVITY:START -->
-<img src="./profile/feed.svg" width="100%" alt="Recent activity: commit dl-genai-project-26-t3 1 week ago; commit forgebench 2 weeks ago; commit forgebench 2 weeks ago; commit forgebench 2 weeks ago; commit dl-genai-project-26-t3 3 weeks ago; commit dl-genai-project-26-t3 3 weeks ago; commit tds-maze-site 3 weeks ago; commit dl-genai-project-26-t3 3 weeks ago"/>
+<img src="./profile/feed.svg" width="100%" alt="Recent activity: commit store-signal 16 minutes ago; commit store-signal 4 hours ago; launch store-signal 4 days ago; commit dl-genai-project-26-t3 1 week ago; commit forgebench 2 weeks ago; commit forgebench 2 weeks ago; commit forgebench 2 weeks ago; commit dl-genai-project-26-t3 3 weeks ago"/>
 
 <details>
 <summary><b>Event log with links</b></summary>
 
+- **12 commits** to [store-signal](https://github.com/nitya-prakash-pandey-2005/store-signal): After submission: tickets act only for stores their reporter runs, fu… [`78f9aad`](https://github.com/nitya-prakash-pandey-2005/store-signal/commit/78f9aadd72301fc4d189cab97ca7d0ae4773ed87) <sub>16 minutes ago</sub>
+- **18 commits** to [store-signal](https://github.com/nitya-prakash-pandey-2005/store-signal): README: Top 5 globally at the ICC × Ignyte Hackathon [`273901e`](https://github.com/nitya-prakash-pandey-2005/store-signal/commit/273901eb3a0f4ab38c8f9d46fea19e0ddcd54e0c) <sub>4 hours ago</sub>
+- **Launch** · [store-signal](https://github.com/nitya-prakash-pandey-2005/store-signal) · Open-sourced <sub>4 days ago</sub>
 - **1 commit** to [dl-genai-project-26-t3](https://github.com/nitya-prakash-pandey-2005/dl-genai-project-26-t3): Final report renamed to 24f1001238_DG_T32026.pdf (instructor&#x27;s naming… [`191240c`](https://github.com/nitya-prakash-pandey-2005/dl-genai-project-26-t3/commit/191240c384bee778febfbcd8df96f675f3c78914) <sub>1 week ago</sub>
 - **6 commits** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): README: drop date from headline numbers heading [`6f6a7a7`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/6f6a7a7c4eee9f3c5908e45cca75b5540e31fa5d) <sub>2 weeks ago</sub>
 - **12 commits** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): Idea deck: Harbor click tasks and codebase run [`9a1f8e8`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/9a1f8e8dd8f0db72cfa791fc56cf08176c1b5924) <sub>2 weeks ago</sub>
 - **1 commit** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): ForgeBench: proof-carrying coding task factory [`12b595e`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/12b595eda2bd736cbcc1594c45e8545f051b9e93) <sub>2 weeks ago</sub>
 - **3 commits** to [dl-genai-project-26-t3](https://github.com/nitya-prakash-pandey-2005/dl-genai-project-26-t3): Final notebook: architecture figures stored in the notebook [`279b53e`](https://github.com/nitya-prakash-pandey-2005/dl-genai-project-26-t3/commit/279b53e3afab0967f2dd49d5af7ec874e52321eb) <sub>3 weeks ago</sub>
-- **7 commits** to [dl-genai-project-26-t3](https://github.com/nitya-prakash-pandey-2005/dl-genai-project-26-t3): Space app redesign: ten sections, temper gradient theme, anime.js ani… [`10a455c`](https://github.com/nitya-prakash-pandey-2005/dl-genai-project-26-t3/commit/10a455c1d20e846fc00eb2065ff03c02744c0f74) <sub>3 weeks ago</sub>
-- **13 commits** to [tds-maze-site](https://github.com/nitya-prakash-pandey-2005/tds-maze-site): by-item 14 [`7a7b7bc`](https://github.com/nitya-prakash-pandey-2005/tds-maze-site/commit/7a7b7bc774d0622094b636b2fade6b3895da282d) <sub>3 weeks ago</sub>
-- **4 commits** to [dl-genai-project-26-t3](https://github.com/nitya-prakash-pandey-2005/dl-genai-project-26-t3): README: Milestone 5 deliverables (notebook and report) [`be03679`](https://github.com/nitya-prakash-pandey-2005/dl-genai-project-26-t3/commit/be03679b1783572a74565e004522d1051344c3ed) <sub>3 weeks ago</sub>
 
 </details>
 <!-- AUTO:ACTIVITY:END -->
@@ -118,6 +118,6 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 
 <div align="center">
 <!-- AUTO:UPDATED:START -->
-<sub>Auto-refreshed by GitHub Actions on 22 Dec 2026, 22:18 IST</sub>
+<sub>Auto-refreshed by GitHub Actions on 23 Dec 2026, 03:28 IST</sub>
 <!-- AUTO:UPDATED:END -->
 </div>
