@@ -209,7 +209,7 @@
 <line x1="148.6" y1="334" x2="148.6" y2="352" stroke="#1C2A48"/>
 <text x="208.9" y="347" class="small boot" text-anchor="middle" style="animation-delay:1.35s">ISSUES <tspan class="strong" style="fill:#A78BFA">0</tspan></text>
 <line x1="269.1" y1="334" x2="269.1" y2="352" stroke="#1C2A48"/>
-<text x="329.4" y="347" class="small boot" text-anchor="middle" style="animation-delay:1.50s">STARS <tspan class="strong" style="fill:#E879F9">1</tspan></text>
+<text x="329.4" y="347" class="small boot" text-anchor="middle" style="animation-delay:1.50s">STARS <tspan class="strong" style="fill:#E879F9">2</tspan></text>
 <line x1="389.7" y1="334" x2="389.7" y2="352" stroke="#1C2A48"/>
 <text x="450.0" y="347" class="small boot" text-anchor="middle" style="animation-delay:1.65s">FORKS <tspan class="strong" style="fill:#A3E635">0</tspan></text>
 <line x1="510.3" y1="334" x2="510.3" y2="352" stroke="#1C2A48"/>
