@@ -59,7 +59,7 @@
   <text x="178" y="109" class="dt">Starred</text>
 </g>
 <g class="pop" style="animation-delay:0.67s">
-  <text x="124" y="146" class="small" text-anchor="end">3 days</text>
+  <text x="124" y="146" class="small" text-anchor="end">4 days</text>
   <circle cx="150" cy="142" r="17" fill="none" stroke="#FB7185" stroke-opacity=".55" stroke-dasharray="3 4" class="spin"/>
   <circle cx="150" cy="142" r="12" fill="#060B18" stroke="#FB7185" stroke-width="1.8" filter="url(#glow)"/>
   <text x="150" y="146.5" text-anchor="middle" class="gl" style="fill:#FB7185">↑</text>
