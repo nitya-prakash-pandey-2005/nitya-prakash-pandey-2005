@@ -39,7 +39,7 @@
 <g fill="none" stroke="#A3E635" stroke-opacity=".8" stroke-width="1.5"><path d="M10,26 L10,10 L26,10"/><path d="M890,26 L890,10 L874,10"/><path d="M10,324 L10,340 L26,340"/><path d="M890,324 L890,340 L874,340"/></g>
 <circle cx="31" cy="34" r="3.5" fill="#A3E635" class="blink"/>
 <text x="44" y="38.5" class="t"><tspan class="code">06 //</tspan> COMMIT CLOCK</text>
-<text x="872" y="38.5" class="stamp" text-anchor="end">SYNC 27 DEC 2026 · IST</text>
+<text x="872" y="38.5" class="stamp" text-anchor="end">SYNC 28 DEC 2026 · IST</text>
 <rect x="28" y="52" width="844" height="1" fill="url(#rule)"/>
 <defs><linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8" stop-opacity="0"/><stop offset="1" stop-color="#38BDF8" stop-opacity=".22"/></linearGradient><linearGradient id="bshim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".6"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient></defs><text x="470" y="74" class="lbl">TIME OF DAY</text><circle cx="200" cy="206" r="118" fill="#0E1730" stroke="#1C2A48"/>
 <circle cx="200" cy="206" r="40.0" fill="none" stroke="#1C2A48"/>
@@ -55,56 +55,56 @@
 <line x1="160.0" y1="206.0" x2="96.0" y2="206.0" stroke="#1C2A48"/>
 <text x="66.0" y="210.0" class="small" text-anchor="middle">18h</text>
 <g class="radar"><path d="M200.0,102.0 A104,104 0 0 1 266.8,126.3 L200.0,206.0 A0,0 0 0 0 200.0,206.0 Z" fill="url(#sweep)"/><line x1="200" y1="206" x2="266.8" y2="126.3" stroke="#38BDF8" stroke-opacity=".7"/></g>
-<path d="M202.4,118.9 A87.15169713368458,87.15169713368458 0 0 1 220.2,121.2 L209.7,165.1 A42,42 0 0 0 201.2,164.0 Z" fill="#A78BFA" fill-opacity="0.8" class="bloom" style="animation-delay:0.20s"><title>00:00–00:59 · 60 commits</title></path>
-<path d="M223.0,128.8 A80.53057293036463,80.53057293036463 0 0 1 238.3,135.2 L220.0,169.1 A42,42 0 0 0 212.0,165.8 Z" fill="#A78BFA" fill-opacity="0.8" class="bloom" style="animation-delay:0.24s"><title>01:00–01:59 · 43 commits</title></path>
-<path d="M238.8,143.0 A74.0,74.0 0 0 1 250.8,152.2 L228.9,175.5 A42,42 0 0 0 222.0,170.2 Z" fill="#A78BFA" fill-opacity="0.8" class="bloom" style="animation-delay:0.28s"><title>02:00–02:59 · 29 commits</title></path>
-<path d="M251.4,157.4 A70.71690669685164,70.71690669685164 0 0 1 260.2,168.9 L235.8,184.0 A42,42 0 0 0 230.5,177.1 Z" fill="#A78BFA" fill-opacity="0.8" class="bloom" style="animation-delay:0.32s"><title>03:00–03:59 · 23 commits</title></path>
-<path d="M264.2,171.3 A72.94703844062046,72.94703844062046 0 0 1 269.9,185.2 L240.2,194.0 A42,42 0 0 0 236.9,186.0 Z" fill="#A78BFA" fill-opacity="0.8" class="bloom" style="animation-delay:0.36s"><title>04:00–04:59 · 27 commits</title></path>
-<path d="M267.6,189.9 A69.5288883019029,69.5288883019029 0 0 1 269.5,204.1 L242.0,204.8 A42,42 0 0 0 240.9,196.3 Z" fill="#A78BFA" fill-opacity="0.8" class="bloom" style="animation-delay:0.40s"><title>05:00–05:59 · 21 commits</title></path>
-<path d="M257.6,207.6 A57.64576478442026,57.64576478442026 0 0 1 256.1,219.4 L240.9,215.7 A42,42 0 0 0 242.0,207.2 Z" fill="#FBBF24" fill-opacity="0.8" class="bloom" style="animation-delay:0.44s"><title>06:00–06:59 · 6 commits</title></path>
-<path d="M251.4,221.3 A53.64901281354015,53.64901281354015 0 0 1 247.2,231.5 L236.9,226.0 A42,42 0 0 0 240.2,218.0 Z" fill="#FBBF24" fill-opacity="0.8" class="bloom" style="animation-delay:0.48s"><title>07:00–07:59 · 3 commits</title></path>
-<path d="M251.7,237.8 A60.71258043593467,60.71258043593467 0 0 1 244.1,247.7 L230.5,234.9 A42,42 0 0 0 235.8,228.0 Z" fill="#FBBF24" fill-opacity="0.8" class="bloom" style="animation-delay:0.52s"><title>08:00–08:59 · 9 commits</title></path>
-<path d="M247.3,256.1 A68.91364395612199,68.91364395612199 0 0 1 236.1,264.7 L222.0,241.8 A42,42 0 0 0 228.9,236.5 Z" fill="#FBBF24" fill-opacity="0.8" class="bloom" style="animation-delay:0.56s"><title>09:00–09:59 · 20 commits</title></path>
-<path d="M228.4,258.6 A59.756771943166704,59.756771943166704 0 0 1 217.1,263.3 L212.0,246.2 A42,42 0 0 0 220.0,242.9 Z" fill="#FBBF24" fill-opacity="0.8" class="bloom" style="animation-delay:0.60s"><title>10:00–10:59 · 8 commits</title></path>
-<path d="M214.1,265.1 A60.71258043593467,60.71258043593467 0 0 1 201.7,266.7 L201.2,248.0 A42,42 0 0 0 209.7,246.9 Z" fill="#FBBF24" fill-opacity="0.8" class="bloom" style="animation-delay:0.64s"><title>11:00–11:59 · 9 commits</title></path>
-<path d="M197.9,279.4 A73.47822106643105,73.47822106643105 0 0 1 183.0,277.5 L190.3,246.9 A42,42 0 0 0 198.8,248.0 Z" fill="#A3E635" fill-opacity="0.8" class="bloom" style="animation-delay:0.68s"><title>12:00–12:59 · 28 commits</title></path>
-<path d="M175.1,289.5 A87.15169713368458,87.15169713368458 0 0 1 158.5,282.7 L180.0,242.9 A42,42 0 0 0 188.0,246.2 Z" fill="#A3E635" fill-opacity="0.8" class="bloom" style="animation-delay:0.72s"><title>13:00–13:59 · 60 commits</title></path>
-<path d="M164.2,264.2 A68.28281640201138,68.28281640201138 0 0 1 153.1,255.6 L171.1,236.5 A42,42 0 0 0 178.0,241.8 Z" fill="#A3E635" fill-opacity="0.8" class="bloom" style="animation-delay:0.76s"><title>14:00–14:59 · 19 commits</title></path>
-<path d="M149.9,253.3 A68.91364395612199,68.91364395612199 0 0 1 141.3,242.1 L164.2,228.0 A42,42 0 0 0 169.5,234.9 Z" fill="#A3E635" fill-opacity="0.8" class="bloom" style="animation-delay:0.80s"><title>15:00–15:59 · 20 commits</title></path>
-<path d="M137.3,239.9 A71.29152956884052,71.29152956884052 0 0 1 131.7,226.4 L159.8,218.0 A42,42 0 0 0 163.1,226.0 Z" fill="#A3E635" fill-opacity="0.8" class="bloom" style="animation-delay:0.84s"><title>16:00–16:59 · 24 commits</title></path>
-<path d="M136.9,221.0 A64.84425001338954,64.84425001338954 0 0 1 135.2,207.8 L158.0,207.2 A42,42 0 0 0 159.1,215.7 Z" fill="#A3E635" fill-opacity="0.8" class="bloom" style="animation-delay:0.88s"><title>17:00–17:59 · 14 commits</title></path>
-<path d="M98.7,203.2 A101.35551562329287,101.35551562329287 0 0 1 101.4,182.5 L159.1,196.3 A42,42 0 0 0 158.0,204.8 Z" fill="#E879F9" fill-opacity="0.8" class="bloom" style="animation-delay:0.92s"><title>18:00–18:59 · 106 commits</title></path>
-<path d="M119.3,182.0 A84.17204380471918,84.17204380471918 0 0 1 126.0,166.0 L163.1,186.0 A42,42 0 0 0 159.8,194.0 Z" fill="#E879F9" fill-opacity="0.8" class="bloom" style="animation-delay:0.96s"><title>19:00–19:59 · 52 commits</title></path>
-<path d="M116.5,154.6 A98.01149302982046,98.01149302982046 0 0 1 128.8,138.7 L169.5,177.1 A42,42 0 0 0 164.2,184.0 Z" fill="#E879F9" fill-opacity="0.8" class="bloom" style="animation-delay:1.00s"><title>20:00–20:59 · 94 commits</title></path>
-<path d="M145.6,148.4 A79.23321317088221,79.23321317088221 0 0 1 158.5,138.5 L178.0,170.2 A42,42 0 0 0 171.1,175.5 Z" fill="#E879F9" fill-opacity="0.8" class="bloom" style="animation-delay:1.04s"><title>21:00–21:59 · 40 commits</title></path>
-<path d="M150.5,114.5 A104.0,104.0 0 0 1 170.3,106.3 L188.0,165.8 A42,42 0 0 0 180.0,169.1 Z" fill="#E879F9" fill-opacity="1" class="bloom" style="animation-delay:1.08s" filter="url(#glow)"><title>22:00–22:59 · 116 commits</title></path>
+<path d="M202.2,128.9 A77.11910324872943,77.11910324872943 0 0 1 217.9,131.0 L209.7,165.1 A42,42 0 0 0 201.2,164.0 Z" fill="#A78BFA" fill-opacity="0.8" class="bloom" style="animation-delay:0.20s"><title>00:00–00:59 · 39 commits</title></path>
+<path d="M220.4,137.4 A71.55675960631075,71.55675960631075 0 0 1 234.0,143.1 L220.0,169.1 A42,42 0 0 0 212.0,165.8 Z" fill="#A78BFA" fill-opacity="0.8" class="bloom" style="animation-delay:0.24s"><title>01:00–01:59 · 27 commits</title></path>
+<path d="M235.2,148.8 A67.11655251113366,67.11655251113366 0 0 1 246.1,157.2 L228.9,175.5 A42,42 0 0 0 222.0,170.2 Z" fill="#A78BFA" fill-opacity="0.8" class="bloom" style="animation-delay:0.28s"><title>02:00–02:59 · 19 commits</title></path>
+<path d="M248.3,160.3 A66.5,66.5 0 0 1 256.6,171.2 L235.8,184.0 A42,42 0 0 0 230.5,177.1 Z" fill="#A78BFA" fill-opacity="0.8" class="bloom" style="animation-delay:0.32s"><title>03:00–03:59 · 18 commits</title></path>
+<path d="M258.5,174.4 A66.5,66.5 0 0 1 263.7,187.0 L240.2,194.0 A42,42 0 0 0 236.9,186.0 Z" fill="#A78BFA" fill-opacity="0.8" class="bloom" style="animation-delay:0.36s"><title>04:00–04:59 · 18 commits</title></path>
+<path d="M264.7,190.6 A66.5,66.5 0 0 1 266.5,204.1 L242.0,204.8 A42,42 0 0 0 240.9,196.3 Z" fill="#A78BFA" fill-opacity="0.8" class="bloom" style="animation-delay:0.40s"><title>05:00–05:59 · 18 commits</title></path>
+<path d="M254.6,207.5 A54.60660171779821,54.60660171779821 0 0 1 253.1,218.7 L240.9,215.7 A42,42 0 0 0 242.0,207.2 Z" fill="#FBBF24" fill-opacity="0.8" class="bloom" style="animation-delay:0.44s"><title>06:00–06:59 · 4 commits</title></path>
+<path d="M249.4,220.7 A51.5,51.5 0 0 1 245.3,230.5 L236.9,226.0 A42,42 0 0 0 240.2,218.0 Z" fill="#FBBF24" fill-opacity="0.8" class="bloom" style="animation-delay:0.48s"><title>07:00–07:59 · 2 commits</title></path>
+<path d="M247.6,235.3 A55.85854122563143,55.85854122563143 0 0 1 240.6,244.4 L230.5,234.9 A42,42 0 0 0 235.8,228.0 Z" fill="#FBBF24" fill-opacity="0.8" class="bloom" style="animation-delay:0.52s"><title>08:00–08:59 · 5 commits</title></path>
+<path d="M244.3,252.9 A64.53959590644374,64.53959590644374 0 0 1 233.8,261.0 L222.0,241.8 A42,42 0 0 0 228.9,236.5 Z" fill="#FBBF24" fill-opacity="0.8" class="bloom" style="animation-delay:0.56s"><title>09:00–09:59 · 15 commits</title></path>
+<path d="M227.6,257.0 A58.03121520040228,58.03121520040228 0 0 1 216.6,261.6 L212.0,246.2 A42,42 0 0 0 220.0,242.9 Z" fill="#FBBF24" fill-opacity="0.8" class="bloom" style="animation-delay:0.60s"><title>10:00–10:59 · 7 commits</title></path>
+<path d="M213.9,264.3 A59.90990257669732,59.90990257669732 0 0 1 201.7,265.9 L201.2,248.0 A42,42 0 0 0 209.7,246.9 Z" fill="#FBBF24" fill-opacity="0.8" class="bloom" style="animation-delay:0.64s"><title>11:00–11:59 · 9 commits</title></path>
+<path d="M198.0,278.0 A72.06243040080456,72.06243040080456 0 0 1 183.3,276.1 L190.3,246.9 A42,42 0 0 0 198.8,248.0 Z" fill="#A3E635" fill-opacity="0.8" class="bloom" style="animation-delay:0.68s"><title>12:00–12:59 · 28 commits</title></path>
+<path d="M175.7,287.5 A85.07919181288746,85.07919181288746 0 0 1 159.5,280.8 L180.0,242.9 A42,42 0 0 0 188.0,246.2 Z" fill="#A3E635" fill-opacity="0.8" class="bloom" style="animation-delay:0.72s"><title>13:00–13:59 · 60 commits</title></path>
+<path d="M164.8,263.2 A67.11655251113366,67.11655251113366 0 0 1 153.9,254.8 L171.1,236.5 A42,42 0 0 0 178.0,241.8 Z" fill="#A3E635" fill-opacity="0.8" class="bloom" style="animation-delay:0.76s"><title>14:00–14:59 · 19 commits</title></path>
+<path d="M153.1,250.3 A64.53959590644374,64.53959590644374 0 0 1 145.0,239.8 L164.2,228.0 A42,42 0 0 0 169.5,234.9 Z" fill="#A3E635" fill-opacity="0.8" class="bloom" style="animation-delay:0.80s"><title>15:00–15:59 · 15 commits</title></path>
+<path d="M140.4,238.2 A67.71708245126285,67.71708245126285 0 0 1 135.1,225.3 L159.8,218.0 A42,42 0 0 0 163.1,226.0 Z" fill="#A3E635" fill-opacity="0.8" class="bloom" style="animation-delay:0.84s"><title>16:00–16:59 · 20 commits</title></path>
+<path d="M141.7,219.9 A59.90990257669732,59.90990257669732 0 0 1 140.1,207.7 L158.0,207.2 A42,42 0 0 0 159.1,215.7 Z" fill="#A3E635" fill-opacity="0.8" class="bloom" style="animation-delay:0.88s"><title>17:00–17:59 · 9 commits</title></path>
+<path d="M102.5,203.3 A97.56071321407137,97.56071321407137 0 0 1 105.1,183.4 L159.1,196.3 A42,42 0 0 0 158.0,204.8 Z" fill="#E879F9" fill-opacity="0.8" class="bloom" style="animation-delay:0.92s"><title>18:00–18:59 · 102 commits</title></path>
+<path d="M121.5,182.6 A81.87314351885779,81.87314351885779 0 0 1 128.0,167.1 L163.1,186.0 A42,42 0 0 0 159.8,194.0 Z" fill="#E879F9" fill-opacity="0.8" class="bloom" style="animation-delay:0.96s"><title>19:00–19:59 · 51 commits</title></path>
+<path d="M116.7,154.7 A97.82262535402747,97.82262535402747 0 0 1 128.9,138.8 L169.5,177.1 A42,42 0 0 0 164.2,184.0 Z" fill="#E879F9" fill-opacity="0.8" class="bloom" style="animation-delay:1.00s"><title>20:00–20:59 · 103 commits</title></path>
+<path d="M138.0,140.4 A90.23310502226732,90.23310502226732 0 0 1 152.7,129.1 L178.0,170.2 A42,42 0 0 0 171.1,175.5 Z" fill="#E879F9" fill-opacity="0.8" class="bloom" style="animation-delay:1.04s"><title>21:00–21:59 · 76 commits</title></path>
+<path d="M150.5,114.5 A104.0,104.0 0 0 1 170.3,106.3 L188.0,165.8 A42,42 0 0 0 180.0,169.1 Z" fill="#E879F9" fill-opacity="1" class="bloom" style="animation-delay:1.08s" filter="url(#glow)"><title>22:00–22:59 · 128 commits</title></path>
 <path d="M145.8,110.3 A110.0,110.0 0 0 1 170.6,100.0 L188.8,165.5 A42,42 0 0 0 179.3,169.4 Z" fill="none" stroke="#E879F9" stroke-width="1.5" class="hotp"/>
-<path d="M180.8,125.3 A82.9960210171809,82.9960210171809 0 0 1 197.7,123.0 L198.8,164.0 A42,42 0 0 0 190.3,165.1 Z" fill="#E879F9" fill-opacity="0.8" class="bloom" style="animation-delay:1.12s"><title>23:00–23:59 · 49 commits</title></path>
+<path d="M178.3,114.8 A93.74937185533099,93.74937185533099 0 0 1 197.4,112.3 L198.8,164.0 A42,42 0 0 0 190.3,165.1 Z" fill="#E879F9" fill-opacity="0.8" class="bloom" style="animation-delay:1.12s"><title>23:00–23:59 · 88 commits</title></path>
 <circle cx="200" cy="206" r="36" fill="#060B18" stroke="#1C2A48"/>
 <defs><clipPath id="ck"><rect x="165.0" y="189.0" width="70" height="25.0"/></clipPath></defs><g clip-path="url(#ck)"><g class="cup" style="--h:204px;animation-delay:0.50s"><text x="200.0" y="208.0" class="val" text-anchor="middle" style="font-size:20px">880</text><text x="200.0" y="174.0" class="val" text-anchor="middle" style="font-size:20px">733</text><text x="200.0" y="140.0" class="val" text-anchor="middle" style="font-size:20px">587</text><text x="200.0" y="106.0" class="val" text-anchor="middle" style="font-size:20px">440</text><text x="200.0" y="72.0" class="val" text-anchor="middle" style="font-size:20px">293</text><text x="200.0" y="38.0" class="val" text-anchor="middle" style="font-size:20px">147</text><text x="200.0" y="4.0" class="val" text-anchor="middle" style="font-size:20px">0</text></g></g>
 <g class="orbit2"><circle cx="200" cy="88" r="3.5" fill="#A3E635" filter="url(#glow)"/></g>
 <text x="200" y="224" class="small" text-anchor="middle">commits</text>
 <rect x="470" y="95" width="9" height="9" rx="2" fill="#A78BFA"/>
 <text x="486" y="104" class="lbl" style="fill:#8A97B4">NIGHT <tspan style="fill:#4A5A7E">00–06</tspan></text>
-<text x="860" y="104" class="small" text-anchor="end" style="fill:#E8EEF9">23%  <tspan style="fill:#8A97B4">203</tspan></text>
+<text x="860" y="104" class="small" text-anchor="end" style="fill:#E8EEF9">16%  <tspan style="fill:#8A97B4">139</tspan></text>
 <rect x="470" y="114" width="390" height="8" rx="4" fill="#0E1730" stroke="#1C2A48" stroke-width=".6"/>
-<rect x="470" y="114" width="173.2" height="8" rx="4" fill="#A78BFA" fill-opacity="0.8" class="grow" style="animation-delay:0.50s"/>
-<clipPath id="bb0"><rect x="470" y="114" width="173.2" height="8" rx="4"/></clipPath><g clip-path="url(#bb0)"><rect x="410" y="114" width="60" height="8" fill="url(#bshim)" class="bshim" style="--w:233px;animation-delay:1.40s"/></g>
+<rect x="470" y="114" width="98.9" height="8" rx="4" fill="#A78BFA" fill-opacity="0.8" class="grow" style="animation-delay:0.50s"/>
+<clipPath id="bb0"><rect x="470" y="114" width="98.9" height="8" rx="4"/></clipPath><g clip-path="url(#bb0)"><rect x="410" y="114" width="60" height="8" fill="url(#bshim)" class="bshim" style="--w:159px;animation-delay:1.40s"/></g>
 <rect x="470" y="145" width="9" height="9" rx="2" fill="#FBBF24"/>
 <text x="486" y="154" class="lbl" style="fill:#8A97B4">MORNING <tspan style="fill:#4A5A7E">06–12</tspan></text>
-<text x="860" y="154" class="small" text-anchor="end" style="fill:#E8EEF9">6%  <tspan style="fill:#8A97B4">55</tspan></text>
+<text x="860" y="154" class="small" text-anchor="end" style="fill:#E8EEF9">5%  <tspan style="fill:#8A97B4">42</tspan></text>
 <rect x="470" y="164" width="390" height="8" rx="4" fill="#0E1730" stroke="#1C2A48" stroke-width=".6"/>
-<rect x="470" y="164" width="46.9" height="8" rx="4" fill="#FBBF24" fill-opacity="0.8" class="grow" style="animation-delay:0.62s"/>
-<clipPath id="bb1"><rect x="470" y="164" width="46.9" height="8" rx="4"/></clipPath><g clip-path="url(#bb1)"><rect x="410" y="164" width="60" height="8" fill="url(#bshim)" class="bshim" style="--w:107px;animation-delay:1.75s"/></g>
+<rect x="470" y="164" width="29.9" height="8" rx="4" fill="#FBBF24" fill-opacity="0.8" class="grow" style="animation-delay:0.62s"/>
+<clipPath id="bb1"><rect x="470" y="164" width="29.9" height="8" rx="4"/></clipPath><g clip-path="url(#bb1)"><rect x="410" y="164" width="60" height="8" fill="url(#bshim)" class="bshim" style="--w:90px;animation-delay:1.75s"/></g>
 <rect x="470" y="195" width="9" height="9" rx="2" fill="#A3E635"/>
 <text x="486" y="204" class="lbl" style="fill:#8A97B4">AFTERNOON <tspan style="fill:#4A5A7E">12–18</tspan></text>
-<text x="860" y="204" class="small" text-anchor="end" style="fill:#E8EEF9">19%  <tspan style="fill:#8A97B4">165</tspan></text>
+<text x="860" y="204" class="small" text-anchor="end" style="fill:#E8EEF9">17%  <tspan style="fill:#8A97B4">151</tspan></text>
 <rect x="470" y="214" width="390" height="8" rx="4" fill="#0E1730" stroke="#1C2A48" stroke-width=".6"/>
-<rect x="470" y="214" width="140.8" height="8" rx="4" fill="#A3E635" fill-opacity="0.8" class="grow" style="animation-delay:0.74s"/>
-<clipPath id="bb2"><rect x="470" y="214" width="140.8" height="8" rx="4"/></clipPath><g clip-path="url(#bb2)"><rect x="410" y="214" width="60" height="8" fill="url(#bshim)" class="bshim" style="--w:201px;animation-delay:2.10s"/></g>
+<rect x="470" y="214" width="107.5" height="8" rx="4" fill="#A3E635" fill-opacity="0.8" class="grow" style="animation-delay:0.74s"/>
+<clipPath id="bb2"><rect x="470" y="214" width="107.5" height="8" rx="4"/></clipPath><g clip-path="url(#bb2)"><rect x="410" y="214" width="60" height="8" fill="url(#bshim)" class="bshim" style="--w:167px;animation-delay:2.10s"/></g>
 <rect x="470" y="245" width="9" height="9" rx="2" fill="#E879F9"/>
 <text x="486" y="254" class="lbl" style="fill:#E8EEF9">EVENING <tspan style="fill:#4A5A7E">18–24</tspan></text>
-<text x="860" y="254" class="small" text-anchor="end" style="fill:#E8EEF9">52%  <tspan style="fill:#8A97B4">457</tspan></text>
+<text x="860" y="254" class="small" text-anchor="end" style="fill:#E8EEF9">62%  <tspan style="fill:#8A97B4">548</tspan></text>
 <rect x="470" y="264" width="390" height="8" rx="4" fill="#0E1730" stroke="#1C2A48" stroke-width=".6"/>
 <rect x="470" y="264" width="390.0" height="8" rx="4" fill="#E879F9" fill-opacity="1" class="grow" style="animation-delay:0.86s" filter="url(#glow)"/>
 <clipPath id="bb3"><rect x="470" y="264" width="390.0" height="8" rx="4"/></clipPath><g clip-path="url(#bb3)"><rect x="410" y="264" width="60" height="8" fill="url(#bshim)" class="bshim" style="--w:450px;animation-delay:2.45s"/></g>
