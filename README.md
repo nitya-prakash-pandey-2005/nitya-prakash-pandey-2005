@@ -71,8 +71,8 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 <a href="https://github.com/nitya-prakash-pandey-2005/AgroSkin-AI"><img src="./profile/projects/04.svg" width="49%" alt="AgroSkin-AI: AI-powered skin disease detection system for rural healthcare using computer vision and deep learning."/></a>
 </p>
 <p>
-<a href="https://github.com/nitya-prakash-pandey-2005/store-signal"><img src="./profile/projects/05.svg" width="49%" alt="store-signal: One store&#x27;s problem, every store&#x27;s signal. An Atlassian Forge app for restaurant chains: a photo or voice note becomes a Jira ticket, a bad batch is held at every store, and the nearest store with safe stock is asked. Rovo agent, MCP and Confluence guides. Codegeist 2026."/></a>
-<a href="https://github.com/nitya-prakash-pandey-2005/Agri-Shield"><img src="./profile/projects/06.svg" width="49%" alt="Agri-Shield: no description yet"/></a>
+<a href="https://github.com/nitya-prakash-pandey-2005/secondknock"><img src="./profile/projects/05.svg" width="49%" alt="secondknock: Rescues failed deliveries over chat, with a receipt for every courier action."/></a>
+<a href="https://github.com/nitya-prakash-pandey-2005/store-signal"><img src="./profile/projects/06.svg" width="49%" alt="store-signal: One store&#x27;s problem, every store&#x27;s signal. An Atlassian Forge app for restaurant chains: a photo or voice note becomes a Jira ticket, a bad batch is held at every store, and the nearest store with safe stock is asked. Rovo agent, MCP and Confluence guides. Codegeist 2026."/></a>
 </p>
 <!-- AUTO:PROJECTS:END -->
 
@@ -93,19 +93,19 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 ## ⚡ Recent activity
 
 <!-- AUTO:ACTIVITY:START -->
-<img src="./profile/feed.svg" width="100%" alt="Recent activity: star store-signal 2 days ago; commit store-signal 4 days ago; commit store-signal 4 days ago; launch store-signal 1 week ago; commit dl-genai-project-26-t3 2 weeks ago; commit forgebench 2 weeks ago; commit forgebench 2 weeks ago; commit forgebench 3 weeks ago"/>
+<img src="./profile/feed.svg" width="100%" alt="Recent activity: commit secondknock 1 hour ago; commit secondknock 1 day ago; star store-signal 3 days ago; launch secondknock 3 days ago; commit store-signal 4 days ago; commit store-signal 4 days ago; launch store-signal 1 week ago; commit dl-genai-project-26-t3 2 weeks ago"/>
 
 <details>
 <summary><b>Event log with links</b></summary>
 
-- **Star** · [store-signal](https://github.com/nitya-prakash-pandey-2005/store-signal) · Starred <sub>2 days ago</sub>
+- **5 commits** to [secondknock](https://github.com/nitya-prakash-pandey-2005/secondknock): fix(film): draw the contact sheet without starting another program [`d6ecde8`](https://github.com/nitya-prakash-pandey-2005/secondknock/commit/d6ecde896a5032211c2539da2ea7c1c0203bb1fb) <sub>1 hour ago</sub>
+- **95 commits** to [secondknock](https://github.com/nitya-prakash-pandey-2005/secondknock): docs(readme): one full run now makes more than 17,400 checks [`f72fb54`](https://github.com/nitya-prakash-pandey-2005/secondknock/commit/f72fb543961228fe9b9d1638ed7342b554a9350f) <sub>1 day ago</sub>
+- **Star** · [store-signal](https://github.com/nitya-prakash-pandey-2005/store-signal) · Starred <sub>3 days ago</sub>
+- **Launch** · [secondknock](https://github.com/nitya-prakash-pandey-2005/secondknock) · Open-sourced <sub>3 days ago</sub>
 - **12 commits** to [store-signal](https://github.com/nitya-prakash-pandey-2005/store-signal): Tickets act only for stores their reporter runs, full mutation run (6… [`92bcfd9`](https://github.com/nitya-prakash-pandey-2005/store-signal/commit/92bcfd9168284b83ad7cb09a7c3404b7ac5df876) <sub>4 days ago</sub>
 - **18 commits** to [store-signal](https://github.com/nitya-prakash-pandey-2005/store-signal): README: Top 5 globally at the ICC × Ignyte Hackathon [`273901e`](https://github.com/nitya-prakash-pandey-2005/store-signal/commit/273901eb3a0f4ab38c8f9d46fea19e0ddcd54e0c) <sub>4 days ago</sub>
 - **Launch** · [store-signal](https://github.com/nitya-prakash-pandey-2005/store-signal) · Open-sourced <sub>1 week ago</sub>
 - **1 commit** to [dl-genai-project-26-t3](https://github.com/nitya-prakash-pandey-2005/dl-genai-project-26-t3): Final report renamed to 24f1001238_DG_T32026.pdf (instructor&#x27;s naming… [`191240c`](https://github.com/nitya-prakash-pandey-2005/dl-genai-project-26-t3/commit/191240c384bee778febfbcd8df96f675f3c78914) <sub>2 weeks ago</sub>
-- **6 commits** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): README: drop date from headline numbers heading [`6f6a7a7`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/6f6a7a7c4eee9f3c5908e45cca75b5540e31fa5d) <sub>2 weeks ago</sub>
-- **12 commits** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): Idea deck: Harbor click tasks and codebase run [`9a1f8e8`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/9a1f8e8dd8f0db72cfa791fc56cf08176c1b5924) <sub>2 weeks ago</sub>
-- **1 commit** to [forgebench](https://github.com/nitya-prakash-pandey-2005/forgebench): ForgeBench: proof-carrying coding task factory [`12b595e`](https://github.com/nitya-prakash-pandey-2005/forgebench/commit/12b595eda2bd736cbcc1594c45e8545f051b9e93) <sub>3 weeks ago</sub>
 
 </details>
 <!-- AUTO:ACTIVITY:END -->
@@ -118,6 +118,6 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 
 <div align="center">
 <!-- AUTO:UPDATED:START -->
-<sub>Auto-refreshed by GitHub Actions on 27 Dec 2026, 12:47 IST</sub>
+<sub>Auto-refreshed by GitHub Actions on 27 Dec 2026, 20:52 IST</sub>
 <!-- AUTO:UPDATED:END -->
 </div>
