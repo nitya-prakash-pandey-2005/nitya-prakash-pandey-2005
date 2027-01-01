@@ -93,13 +93,13 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 ## ⚡ Recent activity
 
 <!-- AUTO:ACTIVITY:START -->
-<img src="./profile/feed.svg" width="100%" alt="Recent activity: commit secondknock 4 days ago; commit secondknock 4 days ago; star store-signal 1 week ago; launch secondknock 1 week ago; commit store-signal 1 week ago; commit store-signal 1 week ago; launch store-signal 2 weeks ago; commit dl-genai-project-26-t3 3 weeks ago"/>
+<img src="./profile/feed.svg" width="100%" alt="Recent activity: commit secondknock 5 days ago; commit secondknock 5 days ago; star store-signal 1 week ago; launch secondknock 1 week ago; commit store-signal 1 week ago; commit store-signal 1 week ago; launch store-signal 2 weeks ago; commit dl-genai-project-26-t3 3 weeks ago"/>
 
 <details>
 <summary><b>Event log with links</b></summary>
 
-- **4 commits** to [secondknock](https://github.com/nitya-prakash-pandey-2005/secondknock): docs: keep the badges in the repository, so that they always load [`12bc10f`](https://github.com/nitya-prakash-pandey-2005/secondknock/commit/12bc10ff208fd19c1f6b927d6f8b9329190938c2) <sub>4 days ago</sub>
-- **96 commits** to [secondknock](https://github.com/nitya-prakash-pandey-2005/secondknock): test(web): check what the call said before the slow measurement of th… [`5f157f6`](https://github.com/nitya-prakash-pandey-2005/secondknock/commit/5f157f6a4322bf8759b1561b765786e8911ef41b) <sub>4 days ago</sub>
+- **4 commits** to [secondknock](https://github.com/nitya-prakash-pandey-2005/secondknock): docs: keep the badges in the repository, so that they always load [`12bc10f`](https://github.com/nitya-prakash-pandey-2005/secondknock/commit/12bc10ff208fd19c1f6b927d6f8b9329190938c2) <sub>5 days ago</sub>
+- **96 commits** to [secondknock](https://github.com/nitya-prakash-pandey-2005/secondknock): test(web): check what the call said before the slow measurement of th… [`5f157f6`](https://github.com/nitya-prakash-pandey-2005/secondknock/commit/5f157f6a4322bf8759b1561b765786e8911ef41b) <sub>5 days ago</sub>
 - **Star** · [store-signal](https://github.com/nitya-prakash-pandey-2005/store-signal) · Starred <sub>1 week ago</sub>
 - **Launch** · [secondknock](https://github.com/nitya-prakash-pandey-2005/secondknock) · Open-sourced <sub>1 week ago</sub>
 - **12 commits** to [store-signal](https://github.com/nitya-prakash-pandey-2005/store-signal): Tickets act only for stores their reporter runs, full mutation run (6… [`92bcfd9`](https://github.com/nitya-prakash-pandey-2005/store-signal/commit/92bcfd9168284b83ad7cb09a7c3404b7ac5df876) <sub>1 week ago</sub>
@@ -118,6 +118,6 @@ Other things I've built: a travel RAG agent (LangGraph, Qdrant hybrid search, Co
 
 <div align="center">
 <!-- AUTO:UPDATED:START -->
-<sub>Auto-refreshed by GitHub Actions on 01 Jan 2027, 22:57 IST</sub>
+<sub>Auto-refreshed by GitHub Actions on 02 Jan 2027, 05:10 IST</sub>
 <!-- AUTO:UPDATED:END -->
 </div>
